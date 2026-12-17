@@ -1,0 +1,49 @@
+# D01 — Master audit ledger (increment 1)
+
+Baseline: `6a4f304a73eb96a7ba3504a956ec93f4d6527614`. Upstream v0.7.7. No runtime source, defaults, cache or protection changes. Main remains outside this audit branch.
+
+## Status definitions
+
+- IN_PROGRESS: some source evidence exists but acceptance gaps remain.
+- PENDING: no dedicated audit yet.
+- CLOSED: all agreed acceptance evidence recorded, or explicit owner-approved reduction of scope. No stages claim CLOSED in this first increment.
+
+| Stage | Scope | Status | Evidence / next gate |
+|---|---|---|---|
+| D01.01 | Project inventory | IN_PROGRESS | [Inventory](01-PROJECT-INVENTORY.md); LOC, history and unused-code classification pending |
+| D01.02 | Architecture | IN_PROGRESS | [Architecture](02-ARCHITECTURE.md); full call graph, frontend and lifecycle paths pending |
+| D01.03 | Build system | IN_PROGRESS | [Build](03-BUILD-SYSTEM.md); actual builds, PGO provenance and advisories pending |
+| D01.04 | Runtime | PENDING | Dedicated evidence report required |
+| D01.05 | Loader/HLE | PENDING | Dedicated evidence report required |
+| D01.06 | CPU | PENDING | Dedicated evidence report required |
+| D01.07 | Threading | PENDING | Dedicated evidence report required |
+| D01.08 | GPU | PENDING | Dedicated evidence report required |
+| D01.09 | VRAM | PENDING | Dedicated evidence report required |
+| D01.10 | RAM | PENDING | Dedicated evidence report required |
+| D01.11 | Shaders/PSO | PENDING | Dedicated evidence report required |
+| D01.12 | World streaming | PENDING | Dedicated evidence report required |
+| D01.13 | Frame pacing | PENDING | Dedicated evidence report required |
+| D01.14 | Ray tracing | PENDING | Dedicated evidence report required |
+| D01.15 | Visual parity | PENDING | Dedicated evidence report required |
+| D01.16 | Upscaling | PENDING | Dedicated evidence report required |
+| D01.17 | Audio | PENDING | Dedicated evidence report required |
+| D01.18 | Input | PENDING | Dedicated evidence report required |
+| D01.19 | Startup | PENDING | Dedicated evidence report required |
+| D01.20 | Launcher | PENDING | Dedicated evidence report required |
+| D01.21 | Security | PENDING | Dedicated evidence report required |
+| D01.22 | Code quality | PENDING | Dedicated evidence report required |
+| D01.23 | Testing | PENDING | Dedicated evidence report required |
+| D01.24 | Profiling | PENDING | Dedicated evidence report required |
+| D01.25 | Final audit | PENDING | Dedicated evidence report required |
+
+## Evidence
+
+- Complete recursive baseline tree; all 13 crate manifests; root and launcher locks; selected runtime and launcher entrypoints; release and verification scripts; development documentation and project investigation/upstream skills.
+- Three recorded observations/measurement risks in [25-FINDINGS.json](25-FINDINGS.json), each with source anchors, falsifier and acceptance criteria. No confirmed P0–P3 defect or quantified FPS gain from these observations.
+- Next: D01.04 core lifecycle/logging/configuration, D01.05 loader/HLE, then CPU/threading and GPU. Update this ledger and findings before closing each increment.
+
+## Gates
+
+Keep source facts separate from hypotheses. Use the existing upstream benchmark and visual checks. On a dedicated Windows host perform locked builds and synthetic checks; record negative cases, repeatability, exact binaries, driver and effective settings. Real timing and image parity require controlled hardware tests. Independent focused review remains pending. Do not publish raw logs, caches, personal data or proprietary title files. Follow GPL and upstream attribution.
+
+No Windows build/test, dependency advisory scan, CI execution, gameplay, or hardware profiling performed in this increment. A source tree census does not mean every file has been read. No release or merge requested or performed.
