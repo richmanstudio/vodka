@@ -1,6 +1,6 @@
 # D01.01 — Project inventory
 
-Status: repository inventory verified; full LOC, obsolete-code classification and historical patch-by-patch review open.
+Status: complete path and lockfile inventory and retained history metadata verified; D01.01 remains IN_PROGRESS. Actual physical/logical LOC, feature-aware reachability, all third-party licenses and historical patch-level review remain open.
 Baseline: `6a4f304a73eb96a7ba3504a956ec93f4d6527614` (upstream v0.7.7); tree `24811f3a46392e116c27bb63344d4b9301627035`. Source tree retrieved recursively, not truncated. Counts refer to tracked blobs, not unique blob IDs, logical source lines or installed artifacts.
 
 ## Census
@@ -78,3 +78,27 @@ The five translation/*.digests are large tracked reference outputs (about 2.8 MB
 ## Reproduction and follow-up
 
 From the exact baseline checkout use git ls-tree -r -l HEAD for paths and bytes. For logical/physical LOC obtain the same checkout and run a pinned source counter with generated, third-party and shader categories separated; publish tool version and exclusions. Compare upstream history, check reachability across feature gates and inspect source before declaring unused code. Neither actual LOC nor reachability has been measured here. No proprietary inputs or user paths were inspected.
+
+## Increment 2 — independently re-read machine inventory
+
+| Evidence | Observed result | Remaining limitation |
+|---|---|---|
+| [files.csv](inventory/files.csv) and [summary.json](inventory/summary.json) | 1,308 distinct paths, 1,304 distinct blob IDs; 86,412,038 bytes; category counts sum to 1,308 | Primary path-based categories, not semantic reachability |
+| [dependencies.json](inventory/dependencies.json) | Runtime 104 nodes/215 edges, launcher 497/1,622, pnpm 79 snapshots/84 edges; zero unresolved parsed references; eight pinned Python packages | Target features, external runtime packages, Python edges and individual licenses not established |
+| [history.json](inventory/history.json) | 354 reachable metadata records, one root, no missing parents; complete API pagination | Not pre-import ancestry or review of all historical diffs |
+| [provenance.md](inventory/provenance.md) | Source credits and six principal license texts examined; additional upstream and runtime terms pending | Not a release license clearance |
+| [count_inventory.py](inventory/count_inventory.py) | Local synthetic Git test passed: text, empty file, binary, nonblank counts and mismatched inventory rejection; committed Git blob 175460680ef950192f211937e21d7e5dea3ec8cc equals the tested local blob | Not executed on VODKA baseline; no measured project LOC |
+
+## Exact line count reproduction
+
+From the audit branch checkout, run Python 3 and Git (no execution of VODKA runtime or build scripts required):
+
+```powershell
+python docs/enhanced/audit/inventory/count_inventory.py --inventory docs/enhanced/audit/inventory/files.csv --output ../vodka-d01-loc.json
+````
+
+The script defaults to the immutable baseline commit, validates all paths, modes, sizes and object IDs, reads the committed blobs, separates UTF-8 text from binary/non-UTF-8 and reports physical and nonblank lines by language, category and group. Nonblank lines include comments; do not call this logical SLOC. For logical SLOC run a version-pinned language-aware counter against the same immutable snapshot and document exclusions. The tool refuses overwrite of an existing output file.
+
+## Current blocker and strict gate
+
+The local environment could not resolve github.com for git ls-remote; the connected GitHub tool provides metadata and text but not a full archive or local checkout. Exact LOC and full semantic analysis are not yet proven. Provide a pinned source archive or Git bundle for local analysis, or execute the counter in a checkout and retain the output. Do not start D01.02 until D01.01 acceptance gaps are resolved. No runtime source, defaults or main-branch changes.
