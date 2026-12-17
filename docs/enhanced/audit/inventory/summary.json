@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "baseline": "6a4f304a73eb96a7ba3504a956ec93f4d6527614",
+  "tree": "24811f3a46392e116c27bb63344d4b9301627035",
+  "entries": 1496,
+  "blobs": 1308,
+  "unique_paths": 1308,
+  "unique_blobs": 1304,
+  "bytes": 86412038,
+  "categories": {
+    "agent_workflow": {
+      "files": 20,
+      "bytes": 31726
+    },
+    "license_notice": {
+      "files": 2,
+      "bytes": 36495
+    },
+    "build_configuration": {
+      "files": 30,
+      "bytes": 46597
+    },
+    "ci_or_repo_support": {
+      "files": 17,
+      "bytes": 829441
+    },
+    "repository_metadata": {
+      "files": 1,
+      "bytes": 228
+    },
+    "documentation": {
+      "files": 22,
+      "bytes": 318493
+    },
+    "runtime_source_or_support": {
+      "files": 409,
+      "bytes": 17565410
+    },
+    "test_or_fixture": {
+      "files": 69,
+      "bytes": 739955
+    },
+    "dependency_or_fixture_lock": {
+      "files": 5,
+      "bytes": 185679
+    },
+    "vendored": {
+      "files": 343,
+      "bytes": 3878350
+    },
+    "shader_reference": {
+      "files": 6,
+      "bytes": 14110555
+    },
+    "launcher_frontend_or_support": {
+      "files": 64,
+      "bytes": 568201
+    },
+    "launcher_backend": {
+      "files": 64,
+      "bytes": 859410
+    },
+    "asset": {
+      "files": 4,
+      "bytes": 211425
+    },
+    "localization": {
+      "files": 13,
+      "bytes": 1802381
+    },
+    "build_release_diagnostics_tooling": {
+      "files": 30,
+      "bytes": 343741
+    },
+    "disabled_shader": {
+      "files": 6,
+      "bytes": 117189
+    },
+    "shader_replacement": {
+      "files": 117,
+      "bytes": 44742417
+    },
+    "shader_interface_data": {
+      "files": 86,
+      "bytes": 24345
+    }
+  },
+  "method": "Ordered path and extension rules, not a proof of runtime reachability. Mixed-use files have a single primary category. All rows retain blob SHA.",
+  "limitations": "Physical/logical LOC, generated-source provenance and reachability not established by this metadata."
+}
