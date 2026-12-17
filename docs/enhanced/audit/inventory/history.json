@@ -1,0 +1,3237 @@
+{
+  "schema_version": 1,
+  "baseline": "6a4f304a73eb96a7ba3504a956ec93f4d6527614",
+  "complete_api_pagination": true,
+  "graph_parent_closure": true,
+  "missing_parents": [],
+  "errors": [],
+  "commits": [
+    {
+      "sha": "6a4f304a73eb96a7ba3504a956ec93f4d6527614",
+      "parents": [
+        "41441a0175f6d197c8d0057469d8721ebd98084f"
+      ],
+      "date": "2026-12-17T01:37:25Z",
+      "author": "skuzadev",
+      "subject": "docs(changelog): update v0.7.7 notes for Wave 1-3 PGO and 8 GB VRAM fixes"
+    },
+    {
+      "sha": "41441a0175f6d197c8d0057469d8721ebd98084f",
+      "parents": [
+        "1e913fe417883859091a87de09e287ed0258138c"
+      ],
+      "date": "2026-12-16T22:03:54Z",
+      "author": "skuzadev",
+      "subject": "fix(vram): remove copy-slab auto-gate (A1), retire freed slab slots (F1), compact title BLAS spills (A2), bound pager refusal spin (A3), and allow opt-in AMD tiled alias (B2)"
+    },
+    {
+      "sha": "1e913fe417883859091a87de09e287ed0258138c",
+      "parents": [
+        "7132b81e64c2f1914ce386bae637ecc73dd39663"
+      ],
+      "date": "2026-12-16T17:54:33Z",
+      "author": "skuzadev",
+      "subject": "build(larp): add opt-in pgo-flush feature for periodic LLVM PGO profile flushes"
+    },
+    {
+      "sha": "7132b81e64c2f1914ce386bae637ecc73dd39663",
+      "parents": [
+        "f6426ea6c25a5420dbd9cba92f634add49c36140"
+      ],
+      "date": "2026-12-16T16:34:51Z",
+      "author": "skuzadev",
+      "subject": "perf(vram): isolate 16MiB Geometry tile heaps, 32MiB small card heaps, 0.5s over-budget sparse unmap, and elastic pager shrink (#3521)"
+    },
+    {
+      "sha": "f6426ea6c25a5420dbd9cba92f634add49c36140",
+      "parents": [
+        "6cf4b1bfeb9f4bde573b9b4c498223694e2e7616"
+      ],
+      "date": "2026-12-16T16:34:51Z",
+      "author": "skuzadev",
+      "subject": "perf(vram): reuse 4MiB producer-segregated copy slabs with GPU zero-fill and per-bin Bind cap"
+    },
+    {
+      "sha": "6cf4b1bfeb9f4bde573b9b4c498223694e2e7616",
+      "parents": [
+        "5ebf5bc6734e079bd8d818cfe2b94e0badf11ce1"
+      ],
+      "date": "2026-12-16T15:33:23Z",
+      "author": "skuzadev",
+      "subject": "gpu/host: allow two-window cold Bind trim during allocation cooldown"
+    },
+    {
+      "sha": "5ebf5bc6734e079bd8d818cfe2b94e0badf11ce1",
+      "parents": [
+        "2898e858ce8b0786ff72b9ce140e3beb5c97bd30"
+      ],
+      "date": "2026-12-16T14:52:41Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): wire raw_at_fast, held_raw_bufs, L1 fed_table_srv_cache, transient_fill_gen, FlatBundleCache, and BundleRecordCache (Wave 2 draw Part 2)"
+    },
+    {
+      "sha": "2898e858ce8b0786ff72b9ce140e3beb5c97bd30",
+      "parents": [
+        "2b493766a8e84dec85283a2b1f68c9209f81ac7b"
+      ],
+      "date": "2026-12-16T14:36:51Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): lazy spare_list recycling (W3-1), warm COM retain dedup (W3-5), and ordered mixed barrier coalescing (G4)"
+    },
+    {
+      "sha": "2b493766a8e84dec85283a2b1f68c9209f81ac7b",
+      "parents": [
+        "ae5890b584918be180875927dfb59e7b25361a9d"
+      ],
+      "date": "2026-12-16T14:33:56Z",
+      "author": "skuzadev",
+      "subject": "perf(audio): add AVX2+FMA DSP convolver/FFT (W3-2) and larp-opus release RTCD/AVX2 build (W3-4)"
+    },
+    {
+      "sha": "ae5890b584918be180875927dfb59e7b25361a9d",
+      "parents": [
+        "294efd7e6f57d027ee1f5fffdb733ecbfa6571f7"
+      ],
+      "date": "2026-12-16T14:33:10Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add surgical #3350 static-only Sent bitmask and W2-1 batched stand/read_entry/TransientTableCache (Wave 2 draw Part 1)"
+    },
+    {
+      "sha": "294efd7e6f57d027ee1f5fffdb733ecbfa6571f7",
+      "parents": [
+        "fcffdc135c4678411b2dd1eb4e577fe6dcc2d02a"
+      ],
+      "date": "2026-12-16T14:23:10Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): restore async-compute overlap (G1), single-flush CopyBatch & CardClock (G2), Bind trim cooldown (G5), and used_lately/taken_gap/rt_write_epoch (W2-2C)"
+    },
+    {
+      "sha": "fcffdc135c4678411b2dd1eb4e577fe6dcc2d02a",
+      "parents": [
+        "75441f26d9078ec56ce57f3144c79bca36045182"
+      ],
+      "date": "2026-12-16T14:20:28Z",
+      "author": "skuzadev",
+      "subject": "perf(audio): add 64-bit XMA bit reservoir, bit-exact SIMD to_i16, and two-slice VecDeque copy (W3-3)"
+    },
+    {
+      "sha": "75441f26d9078ec56ce57f3144c79bca36045182",
+      "parents": [
+        "c4a948a835d563b30b4f810ee5e54673c7a6c221"
+      ],
+      "date": "2026-12-16T14:13:28Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add adaptive sendprep splitting, regions::taken_epoch, and HostPipeline static/RTAS masks (Wave 2 Lane 3A)"
+    },
+    {
+      "sha": "c4a948a835d563b30b4f810ee5e54673c7a6c221",
+      "parents": [
+        "8a34cee847769c595a60a4a8f58c527a8c81245f"
+      ],
+      "date": "2026-12-16T14:12:37Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): defer mips::sent lock-free on MIPS write contention (G3)"
+    },
+    {
+      "sha": "8a34cee847769c595a60a4a8f58c527a8c81245f",
+      "parents": [
+        "7b8182212bfa50cc184a6d8fb1715ef680cfaa09"
+      ],
+      "date": "2026-12-16T14:12:08Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add B7 zero-vzeroupper safecopy, batched descriptor reads, raw_at_fast, and hashed 4096 stripes (Wave 2 Lane 1)"
+    },
+    {
+      "sha": "7b8182212bfa50cc184a6d8fb1715ef680cfaa09",
+      "parents": [
+        "907360fac9e45da8e4a7db7d904e1bcd79b64252"
+      ],
+      "date": "2026-12-16T13:05:22Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): batch texture descriptor remakes with Hold::Unchanged skip and private SRV dedup heap (B4 Phase 1)"
+    },
+    {
+      "sha": "907360fac9e45da8e4a7db7d904e1bcd79b64252",
+      "parents": [
+        "b96831ad00a841e28b5ed7e3a5a3c1f328f1dc2a"
+      ],
+      "date": "2026-12-16T12:55:16Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add 8 KiB L1 StagedMemo and per-list table_const_raw_srv cache (B3)"
+    },
+    {
+      "sha": "b96831ad00a841e28b5ed7e3a5a3c1f328f1dc2a",
+      "parents": [
+        "24754871783a134110ea862a16dcecf138ea1ec8"
+      ],
+      "date": "2026-12-16T12:50:55Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): short-circuit empty state-only thin command lists (B5 Part 1)"
+    },
+    {
+      "sha": "24754871783a134110ea862a16dcecf138ea1ec8",
+      "parents": [
+        "d9ea23e911d8446a197240ae9e238f53fa142834"
+      ],
+      "date": "2026-12-16T12:50:12Z",
+      "author": "skuzadev",
+      "subject": "perf(hle): persist plain-ZLIB dstorage store with 8 GiB cap, free-space floor, uninit libdeflate, and burst prio cap (B1)"
+    },
+    {
+      "sha": "d9ea23e911d8446a197240ae9e238f53fa142834",
+      "parents": [
+        "976bcc1df7167b41b5fb612dad1fd72e7d445b04"
+      ],
+      "date": "2026-12-16T12:45:44Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): harden prelude HeapScatter upload, zero-gap heapfeed, single drain (B2)"
+    },
+    {
+      "sha": "976bcc1df7167b41b5fb612dad1fd72e7d445b04",
+      "parents": [
+        "d0ac26fc19e0b8810843d457b8704ed206b78f7d"
+      ],
+      "date": "2026-12-16T12:13:00Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): defer heap-pass wait to list close, bound entry lock, streamline bind and placed SRVs"
+    },
+    {
+      "sha": "d0ac26fc19e0b8810843d457b8704ed206b78f7d",
+      "parents": [
+        "c94351c88a708c4c2a22837716deaa9e9825f928"
+      ],
+      "date": "2026-12-16T11:55:29Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): place indirect card budgets, guard u64::MAX fence sentinel, split pieces PENDING lock"
+    },
+    {
+      "sha": "c94351c88a708c4c2a22837716deaa9e9825f928",
+      "parents": [
+        "bd1719513e342db568aa872665a70d118ee023a6"
+      ],
+      "date": "2026-12-16T11:34:08Z",
+      "author": "skuzadev",
+      "subject": "infra: add release-check, stage-playtest with rollback, Proof.psm1 and launcher plan export"
+    },
+    {
+      "sha": "bd1719513e342db568aa872665a70d118ee023a6",
+      "parents": [
+        "f927bdf6f7a925a69ae28e6c703be9d68379e865"
+      ],
+      "date": "2026-12-16T11:14:46Z",
+      "author": "skuzadev",
+      "subject": "infra: add v1 evidence contract, strict VIrage comparator, review gate and locked fixtures"
+    },
+    {
+      "sha": "f927bdf6f7a925a69ae28e6c703be9d68379e865",
+      "parents": [
+        "af43e4334b56aec8e61ef00648a3f7bb633be46d"
+      ],
+      "date": "2026-12-16T10:53:00Z",
+      "author": "skuzadev",
+      "subject": "infra: port vetted agent bundle, regressions index, lessons, PR queue and outcomes"
+    },
+    {
+      "sha": "af43e4334b56aec8e61ef00648a3f7bb633be46d",
+      "parents": [
+        "66cc429ba593d975c578ddf0c67176d013b64bc2"
+      ],
+      "date": "2026-12-16T10:34:35Z",
+      "author": "skuzadev",
+      "subject": "docs(release): record verified RTX 3070 benchmark and visual gate results in v0.7.7 CHANGELOG"
+    },
+    {
+      "sha": "66cc429ba593d975c578ddf0c67176d013b64bc2",
+      "parents": [
+        "e3f08bd38badded667b7797b4024aeffe90c42d6"
+      ],
+      "date": "2026-12-16T08:54:58Z",
+      "author": "skuzadev",
+      "subject": "chore(shaders): embed checked 5-profile v0.7.7 digest tables (25904 programs) and re-pin cache_compat tests"
+    },
+    {
+      "sha": "e3f08bd38badded667b7797b4024aeffe90c42d6",
+      "parents": [
+        "f9fbdc7a994005afe12a3346c181ac4f44222a67"
+      ],
+      "date": "2026-12-16T07:29:04Z",
+      "author": "skuzadev",
+      "subject": "perf(cli): run shader-manifest --check profile workers in parallel"
+    },
+    {
+      "sha": "f9fbdc7a994005afe12a3346c181ac4f44222a67",
+      "parents": [
+        "e3882f86c99f12a4c93af05b76446137a697536f"
+      ],
+      "date": "2026-12-16T07:08:47Z",
+      "author": "skuzadev",
+      "subject": "chore(release): bump version to v0.7.7 and update CHANGELOG.md and README.md"
+    },
+    {
+      "sha": "e3882f86c99f12a4c93af05b76446137a697536f",
+      "parents": [
+        "b487da39f130d5f50d24be1eafbdd304084c4671"
+      ],
+      "date": "2026-12-16T05:48:16Z",
+      "author": "skuzadev",
+      "subject": "feat(launcher): port named & shareable settings profiles (#521) with local/DLC field isolation and 13 locales"
+    },
+    {
+      "sha": "b487da39f130d5f50d24be1eafbdd304084c4671",
+      "parents": [
+        "fca27771218d6bacf68db69772b87b0c707f83d3"
+      ],
+      "date": "2026-12-16T05:41:06Z",
+      "author": "skuzadev",
+      "subject": "feat(shaders,gpu): add Wave32 lane mask (#2573), native AMD glass rule (#1928/RDNA#87), join-edges (RDNA#164), opt-in W5 loop_exit/uniform_first_lane, pixel discard dedup (#2512), per-stage root overflow (#2810), and water lighting replacement (#2585)"
+    },
+    {
+      "sha": "fca27771218d6bacf68db69772b87b0c707f83d3",
+      "parents": [
+        "0baee1c63ada3c19d5179c3addf86b0b3f8e9790"
+      ],
+      "date": "2026-12-16T05:10:10Z",
+      "author": "skuzadev",
+      "subject": "feat(shaders,cache): add TranslatorPolicy, unified EffectiveSettings, and per-profile output-digest keying across supported NVIDIA/AMD profiles"
+    },
+    {
+      "sha": "0baee1c63ada3c19d5179c3addf86b0b3f8e9790",
+      "parents": [
+        "f5594ff6a850d56cb2eeb54255476902b7fbffef"
+      ],
+      "date": "2026-12-16T04:28:13Z",
+      "author": "skuzadev",
+      "subject": "feat(capture,gpu): add Photo Mode PNG export (#1756), non-16:9 phone photo pitch (RDNA #118), legacy barrier holds, and saturating subresource/cube bounds"
+    },
+    {
+      "sha": "f5594ff6a850d56cb2eeb54255476902b7fbffef",
+      "parents": [
+        "d494eb0d5ba5cdc3d08b133d662d0ebb1fbc7940"
+      ],
+      "date": "2026-12-16T04:17:39Z",
+      "author": "skuzadev",
+      "subject": "fix(shaders,loader): skip nested shader-prep output (#3028) and add offline/lazy-startup PSO crash journal with allocation-free crash context (#3182)"
+    },
+    {
+      "sha": "d494eb0d5ba5cdc3d08b133d662d0ebb1fbc7940",
+      "parents": [
+        "f87f5a65c7f93ffdd497554193c0ff3f75372c2c"
+      ],
+      "date": "2026-12-16T03:56:13Z",
+      "author": "skuzadev",
+      "subject": "perf(hle): grouped DirectStorage scans, off-lock inflate eviction & OOM retry, empty XMem clear fast-path, scratch streak retention, and write batching (#2826)"
+    },
+    {
+      "sha": "f87f5a65c7f93ffdd497554193c0ff3f75372c2c",
+      "parents": [
+        "658fe2e90b0d498ca3b63bedd13a3c5570bd0ee6"
+      ],
+      "date": "2026-12-16T03:55:02Z",
+      "author": "skuzadev",
+      "subject": "fix(stability): native 1440p crash (#2451), make lighting/P11 splits opt-in (#2696/#2862), NR session/VRAM/direct guardrails (#3123), and opt-in LOD-2 guard (#2700/#3217)"
+    },
+    {
+      "sha": "658fe2e90b0d498ca3b63bedd13a3c5570bd0ee6",
+      "parents": [
+        "75aada96afdec172386c1c20eae45d50a5e68364"
+      ],
+      "date": "2026-12-16T03:38:58Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): add stale RT retirement (#2892) & compaction polish, AliasPool retention fix (#1532), fast aligned geometry release (#2844), and nonblocking device-removal diagnostics (#2752)"
+    },
+    {
+      "sha": "75aada96afdec172386c1c20eae45d50a5e68364",
+      "parents": [
+        "f226c2b9ec336b778a33a167c86b36cd75350ffa"
+      ],
+      "date": "2026-12-16T03:18:54Z",
+      "author": "skuzadev",
+      "subject": "feat(input,audio): add per-stick sensitivity & curves (#2812), swapped mouse buttons (#1994), and XMA quant-step extension fix (#1020)"
+    },
+    {
+      "sha": "f226c2b9ec336b778a33a167c86b36cd75350ffa",
+      "parents": [
+        "f5377c8e3f8349a2a253bd4cfba242dbd71f658f"
+      ],
+      "date": "2026-12-16T03:04:18Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add opt-in async close worker, opt-in CBV scratch revalidation (#2469), burst promotion (#2737), idle bind/indirect trims, and runtime GPU driver logging"
+    },
+    {
+      "sha": "f5377c8e3f8349a2a253bd4cfba242dbd71f658f",
+      "parents": [
+        "0e53bc94fb07d4fb4f938a02f14ea6f11c1cad66"
+      ],
+      "date": "2026-12-16T02:58:47Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add secondary sampler mip bias (#1099), rotating texture watch, split upload reservations (#3009), copy-slab bins (#2008), and tight-card copy admission"
+    },
+    {
+      "sha": "0e53bc94fb07d4fb4f938a02f14ea6f11c1cad66",
+      "parents": [
+        "d024011e959a0706de24e58c1df64cb058196064"
+      ],
+      "date": "2026-12-16T02:23:26Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): absolute frame-cap deadlines, FSR/DLSS-G fence safety & deferred retirement (#2918), XeSS/XeFG/Reflex recovery, and fenced Frame Warp timing"
+    },
+    {
+      "sha": "d024011e959a0706de24e58c1df64cb058196064",
+      "parents": [
+        "9ae1b881032d95094aeafaea67441dbe97ebece2"
+      ],
+      "date": "2026-12-16T02:22:23Z",
+      "author": "skuzadev",
+      "subject": "fix(launcher): clarify mip bias default, decoration shift labels, stream budget, and 6 GB below-minimum VRAM guidance"
+    },
+    {
+      "sha": "9ae1b881032d95094aeafaea67441dbe97ebece2",
+      "parents": [
+        "a88725f8e347f18d01e4585ffd97298f72fd127f"
+      ],
+      "date": "2026-12-16T02:05:09Z",
+      "author": "skuzadev",
+      "subject": "feat(gpu): add cache-aware startup shader banner, gate diagnostic mip footprint queries, and fix descriptor/staging leaks (#2886, #2855)"
+    },
+    {
+      "sha": "a88725f8e347f18d01e4585ffd97298f72fd127f",
+      "parents": [
+        "c00f5edada54b509beebe842560d27a5ec843b18"
+      ],
+      "date": "2026-12-16T02:02:17Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): add wait-free prebuilt RT BLAS compaction, RT memory ledger, and dedicated 4 MiB RT slab heaps"
+    },
+    {
+      "sha": "c00f5edada54b509beebe842560d27a5ec843b18",
+      "parents": [
+        "84a687d522a93a7f635a261754e22614d746462e"
+      ],
+      "date": "2026-12-16T01:50:43Z",
+      "author": "skuzadev",
+      "subject": "feat(launcher): port updater GET retry (#2283) and live HAGS state detection (#3192)"
+    },
+    {
+      "sha": "84a687d522a93a7f635a261754e22614d746462e",
+      "parents": [
+        "f95c0ab02c66a4600c5bb6376e9e49840745d89a"
+      ],
+      "date": "2026-12-16T01:41:56Z",
+      "author": "skuzadev",
+      "subject": "feat(launcher): clarify shader preparation progress wording across all 13 locales"
+    },
+    {
+      "sha": "f95c0ab02c66a4600c5bb6376e9e49840745d89a",
+      "parents": [
+        "a63516620ef340bd29fe9d5749bbf37e8925d180"
+      ],
+      "date": "2026-12-16T01:39:27Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): SplitMix64 texture-reader sharding (RDNA #99) and lock-free paged RangeSet for WC/coherent heaps"
+    },
+    {
+      "sha": "a63516620ef340bd29fe9d5749bbf37e8925d180",
+      "parents": [
+        "bf5d8e6cd76e478237093c488090f33f243d1774"
+      ],
+      "date": "2026-12-16T01:37:49Z",
+      "author": "skuzadev",
+      "subject": "feat(launcher): detect and log per-adapter GPU driver versions in startup and triage diagnostics"
+    },
+    {
+      "sha": "bf5d8e6cd76e478237093c488090f33f243d1774",
+      "parents": [
+        "7fc23cf951a7e9cb1b6c524392d20d5a9281106d"
+      ],
+      "date": "2026-12-15T16:23:31Z",
+      "author": "skuzadev",
+      "subject": "refactor(gpu): centralize GPU vendor quirks into vendor::HostPolicy + source lint + PR #2571"
+    },
+    {
+      "sha": "7fc23cf951a7e9cb1b6c524392d20d5a9281106d",
+      "parents": [
+        "0f331e0875b1fec4acfb663a098a4d4bd7bc0fdc"
+      ],
+      "date": "2026-12-15T15:57:20Z",
+      "author": "skuzadev",
+      "subject": "v0.7.7 wave 1: VRAM release_back/owned borrows, draw.rs churn, #2612 ordered drain, DXCache warm-map, and 0xC0000374 crash capture"
+    },
+    {
+      "sha": "0f331e0875b1fec4acfb663a098a4d4bd7bc0fdc",
+      "parents": [
+        "bfc640ec401ed2943a28bf4c08c231e1fad4b4aa"
+      ],
+      "date": "2026-12-16T00:50:51Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): pressure-gate VRAM alerts with 180s cooldown, context-aware hints & LARP_VIEW_STRIPES manifest"
+    },
+    {
+      "sha": "bfc640ec401ed2943a28bf4c08c231e1fad4b4aa",
+      "parents": [
+        "3f1f5ef0b625c9fe0b32136827f2479e39a6f307"
+      ],
+      "date": "2026-12-15T22:55:25Z",
+      "author": "skuzadev",
+      "subject": "feat(hle): split F10 Picture into Picture and HDR & FX tabs (keep settings.ini compatible)"
+    },
+    {
+      "sha": "3f1f5ef0b625c9fe0b32136827f2479e39a6f307",
+      "parents": [
+        "164d9fa0277758eeee89baaafaa18b469c458589"
+      ],
+      "date": "2026-12-15T21:25:52Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu,core): PIX-driven CPU prep & frame-pacing overhaul (W1-W4, zero cache rebuild)"
+    },
+    {
+      "sha": "164d9fa0277758eeee89baaafaa18b469c458589",
+      "parents": [
+        "90aeb8ff057d95ae5f0a11d513cd6907f6ebd9f9"
+      ],
+      "date": "2026-12-15T18:49:52Z",
+      "author": "skuzadev",
+      "subject": "launcher: add GPU arch detection, VRAM fit bar, badges, Trim-to-fit/Undo & triage stamp"
+    },
+    {
+      "sha": "90aeb8ff057d95ae5f0a11d513cd6907f6ebd9f9",
+      "parents": [
+        "a40d8cf88db5111b23307c80a08b53cc585e12f3"
+      ],
+      "date": "2026-12-15T18:46:00Z",
+      "author": "skuzadev",
+      "subject": "gpu: release idle DLSS SR under Ray Reconstruction on <=10 GiB GPUs & log config_fit"
+    },
+    {
+      "sha": "a40d8cf88db5111b23307c80a08b53cc585e12f3",
+      "parents": [
+        "8080459700044e2b3fff8793efb02476ce3ec4df"
+      ],
+      "date": "2026-12-15T16:54:52Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): warm-map NVIDIA DXCache at startup and bound in-world non-cull PSO waits"
+    },
+    {
+      "sha": "8080459700044e2b3fff8793efb02476ce3ec4df",
+      "parents": [
+        "6fe66caccaaf9b9ebd8b72024b08fc2ab2a7738a"
+      ],
+      "date": "2026-12-15T16:19:00Z",
+      "author": "skuzadev",
+      "subject": "fix(ultrawide): port PR #2830 high-ASLR alloc_near search below image"
+    },
+    {
+      "sha": "6fe66caccaaf9b9ebd8b72024b08fc2ab2a7738a",
+      "parents": [
+        "128054814bf0204aee379185ef1c41f3edde93a7"
+      ],
+      "date": "2026-12-15T16:15:59Z",
+      "author": "skuzadev",
+      "subject": "fix(subrender): port PR #2784 lighting/P11 split fixes + 3-way producer ordering"
+    },
+    {
+      "sha": "128054814bf0204aee379185ef1c41f3edde93a7",
+      "parents": [
+        "1c0235c5739675032c408d1d05ac9deda1986fad"
+      ],
+      "date": "2026-12-15T16:00:39Z",
+      "author": "skuzadev",
+      "subject": "Apply sun-tile guard across all GPU vendors (#2571) and log version/prerelease support"
+    },
+    {
+      "sha": "1c0235c5739675032c408d1d05ac9deda1986fad",
+      "parents": [
+        "8792e78415faa223853cd588d9b47c12d2a4feb7"
+      ],
+      "date": "2026-12-15T15:48:30Z",
+      "author": "skuzadev",
+      "subject": "Add HDR picture settings, live HUD brightness, and startup HDR refresh (#1287, #1538)"
+    },
+    {
+      "sha": "8792e78415faa223853cd588d9b47c12d2a4feb7",
+      "parents": [
+        "bf7b00e3fb6055c3232dd21cad9455ba30e12781"
+      ],
+      "date": "2026-12-15T15:00:44Z",
+      "author": "skuzadev",
+      "subject": "Default Series S upscaler mode to Quality (2/3 scale)"
+    },
+    {
+      "sha": "bf7b00e3fb6055c3232dd21cad9455ba30e12781",
+      "parents": [
+        "bc03b2225b502b06242286db108b5f057b17bef4"
+      ],
+      "date": "2026-12-15T09:20:49Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): make LARP_THIN_STREAM_YIELD opt-in after VIrage A/B"
+    },
+    {
+      "sha": "bc03b2225b502b06242286db108b5f057b17bef4",
+      "parents": [
+        "0f3cfc61fcf29f32efd1183610c2cc1a0f687d9b"
+      ],
+      "date": "2026-12-15T08:13:31Z",
+      "author": "skuzadev",
+      "subject": "test(gate): add rain/barrier guards, release gate and v0.7.6 changelog"
+    },
+    {
+      "sha": "0f3cfc61fcf29f32efd1183610c2cc1a0f687d9b",
+      "parents": [
+        "f71bf6b6f56a3bffe81a33393704b857fe85af00"
+      ],
+      "date": "2026-12-15T08:13:31Z",
+      "author": "skuzadev",
+      "subject": "fix(framewarp,launcher,hle): lazy NGX init, #2629/#2633 guards and launcher hardening"
+    },
+    {
+      "sha": "f71bf6b6f56a3bffe81a33393704b857fe85af00",
+      "parents": [
+        "db5079b1e99e78f282b86707e9a32b5e66f5f1a2"
+      ],
+      "date": "2026-12-15T08:13:30Z",
+      "author": "skuzadev",
+      "subject": "feat(overlay,launcher): add Auto Perf Alerts (F11) and live Limiter advisor"
+    },
+    {
+      "sha": "db5079b1e99e78f282b86707e9a32b5e66f5f1a2",
+      "parents": [
+        "b3fd72215214ec8db28e6ca8864eac633f7f73b3"
+      ],
+      "date": "2026-12-15T08:13:30Z",
+      "author": "skuzadev",
+      "subject": "fix(hle): harden SMT/hybrid CPU audio placement, EcoQoS opt-out and opt-in MMCSS (#416)"
+    },
+    {
+      "sha": "b3fd72215214ec8db28e6ca8864eac633f7f73b3",
+      "parents": [
+        "19c68e65a6e15afc6266d1edb721d3fd12d00022"
+      ],
+      "date": "2026-12-15T08:13:30Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu): prevent promoted-stage placeholder cache poisoning and harden descriptors"
+    },
+    {
+      "sha": "19c68e65a6e15afc6266d1edb721d3fd12d00022",
+      "parents": [
+        "926b76cb0a931daeb6f8bf04cd99907f4ff2f1cf"
+      ],
+      "date": "2026-12-15T08:13:30Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu,hle): fix driving texture streaming stalls (#1896) and GPU memory guards"
+    },
+    {
+      "sha": "926b76cb0a931daeb6f8bf04cd99907f4ff2f1cf",
+      "parents": [
+        "18b1fcf3b8c035ccab46975557cbe4fde0d71f6b"
+      ],
+      "date": "2026-12-15T05:49:54Z",
+      "author": "skuzadev",
+      "subject": "feat(launcher): add 1-click Reflex 2 Frame Warp runtime installer and bump v0.7.5"
+    },
+    {
+      "sha": "18b1fcf3b8c035ccab46975557cbe4fde0d71f6b",
+      "parents": [
+        "bd9b7c28d36625fc541f960445a4099ea6f001ff",
+        "fba7fab2a79dd8f0fa8302389f936ff95e63a8af"
+      ],
+      "date": "2026-12-15T05:15:39Z",
+      "author": "skuzadev",
+      "subject": "Merge release/v0.7.4: VODKA v0.7.4"
+    },
+    {
+      "sha": "fba7fab2a79dd8f0fa8302389f936ff95e63a8af",
+      "parents": [
+        "4d323f030ada36bbcb08f5d457782ef880849122"
+      ],
+      "date": "2026-12-15T04:47:54Z",
+      "author": "skuzadev",
+      "subject": "docs(changelog): sync 0.7.4 entries for mixer timer fallback and descriptor spin yield"
+    },
+    {
+      "sha": "4d323f030ada36bbcb08f5d457782ef880849122",
+      "parents": [
+        "3e27ded2f5c2217caaf2833b062692aafbe77b4b"
+      ],
+      "date": "2026-12-15T04:42:36Z",
+      "author": "skuzadev",
+      "subject": "fix(hle,gpu): preserve mixer timer opt-out on throttling fallback and yield in descriptor spin"
+    },
+    {
+      "sha": "3e27ded2f5c2217caaf2833b062692aafbe77b4b",
+      "parents": [
+        "2ee84de333c30269f5edb3f560bab17900928806"
+      ],
+      "date": "2026-12-15T04:08:53Z",
+      "author": "skuzadev",
+      "subject": "docs(changelog): sync 0.7.4 entries for audio/sched, scoped barriers, and rain MappedCache"
+    },
+    {
+      "sha": "2ee84de333c30269f5edb3f560bab17900928806",
+      "parents": [
+        "7e1129419d7997cb796cde14f44de87c39d2c3a1"
+      ],
+      "date": "2026-12-15T03:44:50Z",
+      "author": "skuzadev",
+      "subject": "perf(rain): cache VirtualQuery regions in rain::tick to eliminate VAD lock stall"
+    },
+    {
+      "sha": "7e1129419d7997cb796cde14f44de87c39d2c3a1",
+      "parents": [
+        "3ab56a90fc554748dab31d3db40547e46ae4e51e"
+      ],
+      "date": "2026-12-15T03:24:03Z",
+      "author": "skuzadev",
+      "subject": "perf(gpu): replace SYNC_ALL/ACCESS_COMMON in card copy barriers with scoped buffer barriers"
+    },
+    {
+      "sha": "3ab56a90fc554748dab31d3db40547e46ae4e51e",
+      "parents": [
+        "a96eef4ddd598fa45b37eab0dbd227a8dbac95e5"
+      ],
+      "date": "2026-12-15T02:35:20Z",
+      "author": "skuzadev",
+      "subject": "fix(audio,sched): eliminate 8C/16T audio crackling and prep_ms priority inversion"
+    },
+    {
+      "sha": "a96eef4ddd598fa45b37eab0dbd227a8dbac95e5",
+      "parents": [
+        "60c7070be7021f6b3d7b5c6c108862704a623f3d"
+      ],
+      "date": "2026-12-15T02:07:05Z",
+      "author": "skuzadev",
+      "subject": "test(launcher): include LARP_FRAME_WARP_MAX_DEG in managed env contract test"
+    },
+    {
+      "sha": "60c7070be7021f6b3d7b5c6c108862704a623f3d",
+      "parents": [
+        "58888e2275dd143f313041abfdca826430dbd4cb"
+      ],
+      "date": "2026-12-15T01:59:49Z",
+      "author": "skuzadev",
+      "subject": "chore(release): bump version to 0.7.4 and update CHANGELOG.md"
+    },
+    {
+      "sha": "58888e2275dd143f313041abfdca826430dbd4cb",
+      "parents": [
+        "30e05efba74b79ce8e1f6abfe515b70a869cd640"
+      ],
+      "date": "2026-12-15T01:58:46Z",
+      "author": "skuzadev",
+      "subject": "feat(gpu,launcher): upgrade Reflex 2 Frame Warp predictor, DLSS-G pairing, F10 toggle, and reach control"
+    },
+    {
+      "sha": "30e05efba74b79ce8e1f6abfe515b70a869cd640",
+      "parents": [
+        "8ee72dbf6a2f774bc67247d79a7c3bb82ab3f4aa"
+      ],
+      "date": "2026-12-15T01:52:26Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu,hle,launcher,cli): adopt 7 Beer-by-Foxhound hardening and UX improvements"
+    },
+    {
+      "sha": "8ee72dbf6a2f774bc67247d79a7c3bb82ab3f4aa",
+      "parents": [
+        "17b0a51906b2d05be92eaaaef3487d83dae169d7"
+      ],
+      "date": "2026-12-15T01:46:36Z",
+      "author": "skuzadev",
+      "subject": "fix(mnk,launcher): fix weightlifting trigger delay, clarify Map/View binding, and cover NPC Space prompts (#1380)"
+    },
+    {
+      "sha": "17b0a51906b2d05be92eaaaef3487d83dae169d7",
+      "parents": [
+        "e8e1a6c2c5edf42b95406d87f4ab4223fe34fe10"
+      ],
+      "date": "2026-12-15T01:21:47Z",
+      "author": "skuzadev",
+      "subject": "fix(gpu,rain): synchronize card-side padded SRV/CBV copies with enhanced barriers"
+    },
+    {
+      "sha": "e8e1a6c2c5edf42b95406d87f4ab4223fe34fe10",
+      "parents": [
+        "2525270b26f3c71dc0abc96c1d189ed7ef55233a"
+      ],
+      "date": "2026-12-14T21:52:56Z",
+      "author": "skuzadev",
+      "subject": "feat(weather,launcher): add opt-in Rain Fix (LARP_RAIN_FIX & F10 live toggle)"
+    },
+    {
+      "sha": "bd9b7c28d36625fc541f960445a4099ea6f001ff",
+      "parents": [
+        "8ae22b02f19c15bf0da60a8f0d4fb076004e88f7"
+      ],
+      "date": "2026-12-14T21:39:36Z",
+      "author": "skuza-oss",
+      "subject": "Add Ko-fi to the GitHub Sponsor button"
+    },
+    {
+      "sha": "2525270b26f3c71dc0abc96c1d189ed7ef55233a",
+      "parents": [
+        "24c529afd3fe0e34f643decd720616e5eeb516d9"
+      ],
+      "date": "2026-12-14T20:30:08Z",
+      "author": "skuzadev",
+      "subject": "perf(heapfeed,subrender): keep LARP_HEAP_DIRECT opt-in and guard static CBV slot"
+    },
+    {
+      "sha": "24c529afd3fe0e34f643decd720616e5eeb516d9",
+      "parents": [
+        "a99e7d9582b461aa35517b08a85549d927c6d667"
+      ],
+      "date": "2026-12-14T19:47:18Z",
+      "author": "skuzadev",
+      "subject": "perf: zero-rebuild Wave 1 + Wave 2 CPU, streaming, RT & UX optimizations"
+    },
+    {
+      "sha": "a99e7d9582b461aa35517b08a85549d927c6d667",
+      "parents": [
+        "8ae22b02f19c15bf0da60a8f0d4fb076004e88f7"
+      ],
+      "date": "2026-12-14T18:46:37Z",
+      "author": "skuzadev",
+      "subject": "chore: integrate 18 zero-rebuild PRs and #2255 workstation RTX DLSS 5"
+    },
+    {
+      "sha": "8ae22b02f19c15bf0da60a8f0d4fb076004e88f7",
+      "parents": [
+        "389813d884adbcc211d52a26078ae442172f87ee"
+      ],
+      "date": "2026-12-14T17:14:27Z",
+      "author": "skuzadev",
+      "subject": "release: prepare v0.7.3 (zero-rebuild RTX 40 tile fix, all-RTX DLSS 5, streaming/CPU pacing, Tauri Linux)"
+    },
+    {
+      "sha": "389813d884adbcc211d52a26078ae442172f87ee",
+      "parents": [
+        "eeb86aeed707beb080e1be68b2aec411ac8d9cbd"
+      ],
+      "date": "2026-12-14T15:16:03Z",
+      "author": "skuza-oss",
+      "subject": "ci: harden anti-malware guard against homoglyph and fake-download spam"
+    },
+    {
+      "sha": "eeb86aeed707beb080e1be68b2aec411ac8d9cbd",
+      "parents": [
+        "d48856701ec8007cf81346cddbcdab4a431dec6d"
+      ],
+      "date": "2026-12-14T13:33:14Z",
+      "author": "skuzadev",
+      "subject": "Preserve promoted shader sidecars across releases and reject incomplete replacements"
+    },
+    {
+      "sha": "d48856701ec8007cf81346cddbcdab4a431dec6d",
+      "parents": [
+        "cac12de8003f32877d64d62316b9ae4f57c3604d"
+      ],
+      "date": "2026-12-14T13:14:52Z",
+      "author": "skuzadev",
+      "subject": "release: prepare v0.7.2"
+    },
+    {
+      "sha": "cac12de8003f32877d64d62316b9ae4f57c3604d",
+      "parents": [
+        "9aee551f4c58f38e998abb695eceef58c8aa580a"
+      ],
+      "date": "2026-12-14T08:17:04Z",
+      "author": "skuzadev",
+      "subject": "streaming: add opt-in synchronized adaptive mip-limit scaling (#1296, @marquezinii)"
+    },
+    {
+      "sha": "9aee551f4c58f38e998abb695eceef58c8aa580a",
+      "parents": [
+        "d2a8e8bd91a6ffcb9c3e59264eaa3a28ba4cc8cf"
+      ],
+      "date": "2026-12-14T08:08:22Z",
+      "author": "skuzadev",
+      "subject": "Translate final QA2 setup, save feedback and runner strings across all 12 locales"
+    },
+    {
+      "sha": "d2a8e8bd91a6ffcb9c3e59264eaa3a28ba4cc8cf",
+      "parents": [
+        "ad7b9437c9e1407012533649d6bd3649e47e9b12",
+        "60e4ffd275b137d62f52967b6cead63df72a98d3"
+      ],
+      "date": "2026-12-14T08:07:09Z",
+      "author": "skuzadev",
+      "subject": "Merge v072-dev (60e4ffd) into launcher-ux and port Neural Rendering gating"
+    },
+    {
+      "sha": "ad7b9437c9e1407012533649d6bd3649e47e9b12",
+      "parents": [
+        "51281a2e7cf883065955b06c07dab0bad5ef099d",
+        "180cbf0827996a9d54cada9ef826cab23e19d54e"
+      ],
+      "date": "2026-12-14T08:04:58Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-linux' (QA2 fixes N01-N14) into launcher-ux"
+    },
+    {
+      "sha": "60e4ffd275b137d62f52967b6cead63df72a98d3",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T08:03:15Z",
+      "author": "skuzadev",
+      "subject": "v0.7.2-dev: promoted bindings with pooled Bind VRAM, shader/barrier wins, RT/memory/input fixes, experimental DLSS 5 NR"
+    },
+    {
+      "sha": "180cbf0827996a9d54cada9ef826cab23e19d54e",
+      "parents": [
+        "6cddabe72f89d70695ddbfb19396941c2498946f"
+      ],
+      "date": "2026-12-14T08:03:01Z",
+      "author": "skuzadev",
+      "subject": "Keep launcher overrides, runner checks and Play in sync"
+    },
+    {
+      "sha": "51281a2e7cf883065955b06c07dab0bad5ef099d",
+      "parents": [
+        "4010a3969ed472e86216d4bc039c6c99a960f4f6"
+      ],
+      "date": "2026-12-14T07:58:24Z",
+      "author": "skuzadev",
+      "subject": "Use official Fluxer and Ko-fi brand logos and colors in launcher sidebar"
+    },
+    {
+      "sha": "4010a3969ed472e86216d4bc039c6c99a960f4f6",
+      "parents": [
+        "6cddabe72f89d70695ddbfb19396941c2498946f"
+      ],
+      "date": "2026-12-14T07:53:40Z",
+      "author": "skuzadev",
+      "subject": "Show save failures and recovery, align guided setup actions and fit compact search"
+    },
+    {
+      "sha": "6cddabe72f89d70695ddbfb19396941c2498946f",
+      "parents": [
+        "b61cb93790fb6c339c63c9988d0b3003df70cc9f",
+        "7dcdd36b448db1939dd7cf952f3befa33667f727"
+      ],
+      "date": "2026-12-14T07:36:17Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-i18n-4' into launcher-ux"
+    },
+    {
+      "sha": "7dcdd36b448db1939dd7cf952f3befa33667f727",
+      "parents": [
+        "b61cb93790fb6c339c63c9988d0b3003df70cc9f"
+      ],
+      "date": "2026-12-14T07:35:57Z",
+      "author": "skuzadev",
+      "subject": "Localize Linux launcher setup, updates and diagnostics in all 12 catalogs"
+    },
+    {
+      "sha": "b61cb93790fb6c339c63c9988d0b3003df70cc9f",
+      "parents": [
+        "3b7328483bd9dda4fee13b66e1eb46606afe3baf",
+        "12719cf60b8968dab6f5b0043a14c29b55d53fc8"
+      ],
+      "date": "2026-12-14T07:25:16Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-linux' into launcher-ux"
+    },
+    {
+      "sha": "12719cf60b8968dab6f5b0043a14c29b55d53fc8",
+      "parents": [
+        "b3445759e98507504906dfa3a50290e7161f6b26"
+      ],
+      "date": "2026-12-14T07:20:58Z",
+      "author": "skuzadev",
+      "subject": "Use platform facts across setup, settings, System and recovery"
+    },
+    {
+      "sha": "3b7328483bd9dda4fee13b66e1eb46606afe3baf",
+      "parents": [
+        "8696f4d2423b3c2df225c9b7a180485a90b6214a"
+      ],
+      "date": "2026-12-14T07:14:36Z",
+      "author": "skuzadev",
+      "subject": "Keep Zinc log errors readable on hovered rows"
+    },
+    {
+      "sha": "b3445759e98507504906dfa3a50290e7161f6b26",
+      "parents": [
+        "38bcee262325561633b411d25893442d29ba633c"
+      ],
+      "date": "2026-12-14T07:12:43Z",
+      "author": "skuzadev",
+      "subject": "Release forwarding locks explicitly and isolate parallel Linux fixture startup"
+    },
+    {
+      "sha": "8696f4d2423b3c2df225c9b7a180485a90b6214a",
+      "parents": [
+        "c5da1edaf1ea0bb61ae5fc0abb6d896bd36ffa2c",
+        "c2ca9bba39d5c41b1af3873780a30177c19003f2"
+      ],
+      "date": "2026-12-14T07:04:28Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-i18n-3' into launcher-ux"
+    },
+    {
+      "sha": "c2ca9bba39d5c41b1af3873780a30177c19003f2",
+      "parents": [
+        "c5da1edaf1ea0bb61ae5fc0abb6d896bd36ffa2c"
+      ],
+      "date": "2026-12-14T07:04:11Z",
+      "author": "skuzadev",
+      "subject": "Translate launcher setup, recovery and settings updates in all 12 locales"
+    },
+    {
+      "sha": "38bcee262325561633b411d25893442d29ba633c",
+      "parents": [
+        "b0cf79d0141dc4822e05429b40dd404a01968793",
+        "c5da1edaf1ea0bb61ae5fc0abb6d896bd36ffa2c"
+      ],
+      "date": "2026-12-14T06:58:58Z",
+      "author": "skuzadev",
+      "subject": "Merge commit 'c5da1ed' into launcher-ux-linux"
+    },
+    {
+      "sha": "b0cf79d0141dc4822e05429b40dd404a01968793",
+      "parents": [
+        "fafdbba650b69d43ded7ef608cc45b8780fbc351",
+        "fd8a51f2d59dec19f2ba2f4f28eef7e99916454a"
+      ],
+      "date": "2026-12-14T06:58:57Z",
+      "author": "skuzadev",
+      "subject": "Merge fd8a51f with runner-group lease monitoring and protected setup fixes"
+    },
+    {
+      "sha": "c5da1edaf1ea0bb61ae5fc0abb6d896bd36ffa2c",
+      "parents": [
+        "fdd62ef67a62e437de3d990fde3f4b0d4d18d32b",
+        "308fb9a25ea9bdfd07c25fb3b10465eec83d1c04"
+      ],
+      "date": "2026-12-14T06:58:22Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-qa-pages' into launcher-ux"
+    },
+    {
+      "sha": "fdd62ef67a62e437de3d990fde3f4b0d4d18d32b",
+      "parents": [
+        "fd8a51f2d59dec19f2ba2f4f28eef7e99916454a",
+        "8a0207ba6800f0cfa1be1808121168ca8dd5e64f"
+      ],
+      "date": "2026-12-14T06:56:17Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-qa-shell' into launcher-ux"
+    },
+    {
+      "sha": "308fb9a25ea9bdfd07c25fb3b10465eec83d1c04",
+      "parents": [
+        "0de1ff4783be83d039d6278b24c2383202b9c432"
+      ],
+      "date": "2026-12-14T06:56:05Z",
+      "author": "skuzadev",
+      "subject": "Keep launcher installs independent of presets and fix page feedback, contrast and rail fit"
+    },
+    {
+      "sha": "8a0207ba6800f0cfa1be1808121168ca8dd5e64f",
+      "parents": [
+        "0de1ff4783be83d039d6278b24c2383202b9c432"
+      ],
+      "date": "2026-12-14T06:55:51Z",
+      "author": "skuzadev",
+      "subject": "Fix launcher navigation, focus, recovery and progress reporting"
+    },
+    {
+      "sha": "fafdbba650b69d43ded7ef608cc45b8780fbc351",
+      "parents": [
+        "254308a6ddaaeb37c258ba5986a279d438b5f436"
+      ],
+      "date": "2026-12-14T06:51:29Z",
+      "author": "skuzadev",
+      "subject": "Package a verified opt-in native Linux launcher alongside Tk and test extracted candidates"
+    },
+    {
+      "sha": "fd8a51f2d59dec19f2ba2f4f28eef7e99916454a",
+      "parents": [
+        "0de1ff4783be83d039d6278b24c2383202b9c432",
+        "1f25ef8b78704ac77666029a79c8233597241f4f"
+      ],
+      "date": "2026-12-14T06:51:28Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-shell-os' into launcher-ux"
+    },
+    {
+      "sha": "1f25ef8b78704ac77666029a79c8233597241f4f",
+      "parents": [
+        "0de1ff4783be83d039d6278b24c2383202b9c432"
+      ],
+      "date": "2026-12-14T06:50:40Z",
+      "author": "skuzadev",
+      "subject": "Keep runtime locks through launcher crashes and validate forwarded Play requests"
+    },
+    {
+      "sha": "254308a6ddaaeb37c258ba5986a279d438b5f436",
+      "parents": [
+        "4a10cfde655aa98755b7d2db725abe9c9c5633f8"
+      ],
+      "date": "2026-12-14T06:46:56Z",
+      "author": "skuzadev",
+      "subject": "Move desktop entries and lock options behind host adapters and release completed locks across fork"
+    },
+    {
+      "sha": "4a10cfde655aa98755b7d2db725abe9c9c5633f8",
+      "parents": [
+        "c80d54c705b0d8136740c7f0a5f2f19f510995c4",
+        "0de1ff4783be83d039d6278b24c2383202b9c432"
+      ],
+      "date": "2026-12-14T06:43:07Z",
+      "author": "skuzadev",
+      "subject": "Merge launcher UX through 0de1ff4 and retain ownership across native launch paths"
+    },
+    {
+      "sha": "c80d54c705b0d8136740c7f0a5f2f19f510995c4",
+      "parents": [
+        "d75927530a3d5eb9395a626bbf5cddf6c66fdd94"
+      ],
+      "date": "2026-12-14T06:37:52Z",
+      "author": "skuzadev",
+      "subject": "Own runner groups through cancellation and classify preparation and guest outcomes"
+    },
+    {
+      "sha": "d75927530a3d5eb9395a626bbf5cddf6c66fdd94",
+      "parents": [
+        "854e646ce2a863fd13d07f56d2fd82728eed72b7"
+      ],
+      "date": "2026-12-14T06:37:22Z",
+      "author": "skuzadev",
+      "subject": "Preserve automatic paths across imports and pin the validated runtime during setup"
+    },
+    {
+      "sha": "0de1ff4783be83d039d6278b24c2383202b9c432",
+      "parents": [
+        "7fd2662449b81717935aa3646e1db7a22810afd3",
+        "e030d084b6bed4cab89feae609c17c090ea24516"
+      ],
+      "date": "2026-12-14T06:33:41Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-firstrun' into launcher-ux"
+    },
+    {
+      "sha": "7fd2662449b81717935aa3646e1db7a22810afd3",
+      "parents": [
+        "0a2d9dd1dbadad0b6b275ee1aeb56f1f20cd7345",
+        "fbfb50d7b2a78db8b8f95df207391ab793baefe7"
+      ],
+      "date": "2026-12-14T06:31:46Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-shell-os' into launcher-ux"
+    },
+    {
+      "sha": "e030d084b6bed4cab89feae609c17c090ea24516",
+      "parents": [
+        "60953f2803ffdebc0b8d5ae4fec1d9df3a500737",
+        "31e093149c3db070b66325dd33338d2447b2cbc5"
+      ],
+      "date": "2026-12-14T06:31:06Z",
+      "author": "skuzadev",
+      "subject": "Merge Play and Settings redesign and wire guided setup, search and reset"
+    },
+    {
+      "sha": "fbfb50d7b2a78db8b8f95df207391ab793baefe7",
+      "parents": [
+        "b6c46be0a3c0c84b776a8bc2ec926fb35f305b22"
+      ],
+      "date": "2026-12-14T06:30:10Z",
+      "author": "skuzadev",
+      "subject": "Handle late webview startup and verify shared locks across launcher processes"
+    },
+    {
+      "sha": "0a2d9dd1dbadad0b6b275ee1aeb56f1f20cd7345",
+      "parents": [
+        "c077e8418b44eb3db4129cdff0678b9c9148d618",
+        "3e321f5664de45795c4b03359009aacf035b7e95"
+      ],
+      "date": "2026-12-14T06:29:11Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-i18n-2' into launcher-ux"
+    },
+    {
+      "sha": "3e321f5664de45795c4b03359009aacf035b7e95",
+      "parents": [
+        "31e093149c3db070b66325dd33338d2447b2cbc5"
+      ],
+      "date": "2026-12-14T06:28:25Z",
+      "author": "skuzadev",
+      "subject": "Translate new launcher Play and Settings text across 12 locales"
+    },
+    {
+      "sha": "b6c46be0a3c0c84b776a8bc2ec926fb35f305b22",
+      "parents": [
+        "8fd9e3a08eb898206cbb6944c3f99a0d05242e8a"
+      ],
+      "date": "2026-12-14T06:28:24Z",
+      "author": "skuzadev",
+      "subject": "Remove desktop shortcuts through pinned handles and preserve unexpected replacements"
+    },
+    {
+      "sha": "c077e8418b44eb3db4129cdff0678b9c9148d618",
+      "parents": [
+        "0b5f3823c0b1dbafbb90054a769edb4f956dfd4f"
+      ],
+      "date": "2026-12-14T06:26:39Z",
+      "author": "skuzadev",
+      "subject": "Give backup restore its own label instead of the window Restore key"
+    },
+    {
+      "sha": "0b5f3823c0b1dbafbb90054a769edb4f956dfd4f",
+      "parents": [
+        "31e093149c3db070b66325dd33338d2447b2cbc5",
+        "56b4fe422d6dded291a91d8e84a414b4ffde442d"
+      ],
+      "date": "2026-12-14T06:25:53Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-i18n' into launcher-ux"
+    },
+    {
+      "sha": "56b4fe422d6dded291a91d8e84a414b4ffde442d",
+      "parents": [
+        "d9b1559ae36035b868b8f0ccfdd9e6f6bfe0f153"
+      ],
+      "date": "2026-12-14T06:24:38Z",
+      "author": "skuzadev",
+      "subject": "Localize launcher saves, system checks, logs and crash guidance in 12 languages"
+    },
+    {
+      "sha": "8fd9e3a08eb898206cbb6944c3f99a0d05242e8a",
+      "parents": [
+        "3e91bbf9969b63b74d9716b3f676c00323622897",
+        "31e093149c3db070b66325dd33338d2447b2cbc5"
+      ],
+      "date": "2026-12-14T06:22:13Z",
+      "author": "skuzadev",
+      "subject": "Merge launcher integration and preserve preparation handling during startup"
+    },
+    {
+      "sha": "60953f2803ffdebc0b8d5ae4fec1d9df3a500737",
+      "parents": [
+        "d9b1559ae36035b868b8f0ccfdd9e6f6bfe0f153"
+      ],
+      "date": "2026-12-14T06:21:54Z",
+      "author": "skuzadev",
+      "subject": "Guide first-run setup through verified paths, save imports and shader preparation, and expose launcher preferences"
+    },
+    {
+      "sha": "3e91bbf9969b63b74d9716b3f676c00323622897",
+      "parents": [
+        "c5ef5fc4deeb5d108d9e2e21de0ab48bf6c48e33"
+      ],
+      "date": "2026-12-14T06:21:52Z",
+      "author": "skuzadev",
+      "subject": "Keep hidden Play supervised and lock shared installations across users"
+    },
+    {
+      "sha": "c5ef5fc4deeb5d108d9e2e21de0ab48bf6c48e33",
+      "parents": [
+        "8da131be839c50db36c9fad44378ae863f57ab5f"
+      ],
+      "date": "2026-12-14T06:21:52Z",
+      "author": "skuzadev",
+      "subject": "Deliver quick-play diagnostics through the live UI handler without a startup gap"
+    },
+    {
+      "sha": "854e646ce2a863fd13d07f56d2fd82728eed72b7",
+      "parents": [
+        "fc88083c00de6ad61d570042a5897bbd7d02d4fd"
+      ],
+      "date": "2026-12-14T06:21:23Z",
+      "author": "skuzadev",
+      "subject": "Resolve native Linux installations, runner options and setup through the platform adapter"
+    },
+    {
+      "sha": "fc88083c00de6ad61d570042a5897bbd7d02d4fd",
+      "parents": [
+        "2a4c45f364d047de0042676f8355e4ee65c143a3"
+      ],
+      "date": "2026-12-14T06:21:23Z",
+      "author": "skuzadev",
+      "subject": "Share Linux layout, path mapping and preparation modes with the native launcher"
+    },
+    {
+      "sha": "31e093149c3db070b66325dd33338d2447b2cbc5",
+      "parents": [
+        "8da131be839c50db36c9fad44378ae863f57ab5f",
+        "eed2c03218f2d00a2522cf3557bdf3f245146ad2"
+      ],
+      "date": "2026-12-14T06:21:12Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-play' into launcher-ux"
+    },
+    {
+      "sha": "eed2c03218f2d00a2522cf3557bdf3f245146ad2",
+      "parents": [
+        "5ba98a96c381a1e56b16fea9795599aa542c2e85"
+      ],
+      "date": "2026-12-14T06:16:06Z",
+      "author": "skuzadev",
+      "subject": "Show Play readiness, consolidate updates and guide shader preparation"
+    },
+    {
+      "sha": "8da131be839c50db36c9fad44378ae863f57ab5f",
+      "parents": [
+        "d9b1559ae36035b868b8f0ccfdd9e6f6bfe0f153",
+        "04292dbac4b66954f853d6e1b7ba8d6fbe110f1f"
+      ],
+      "date": "2026-12-14T06:14:56Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-settings' into launcher-ux"
+    },
+    {
+      "sha": "04292dbac4b66954f853d6e1b7ba8d6fbe110f1f",
+      "parents": [
+        "4a468cb2243495b5e8f4e4351d5ddf52977dfde6"
+      ],
+      "date": "2026-12-14T06:13:32Z",
+      "author": "skuzadev",
+      "subject": "Search launcher settings across sections and flag contextual binding conflicts"
+    },
+    {
+      "sha": "d9b1559ae36035b868b8f0ccfdd9e6f6bfe0f153",
+      "parents": [
+        "e856aca282ea31646e29d8fb21ff3f4c0fb33e34",
+        "65c26eabd8509b9352b5b23345d6fe4879b182cd"
+      ],
+      "date": "2026-12-14T06:13:16Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-system' into launcher-ux"
+    },
+    {
+      "sha": "2a4c45f364d047de0042676f8355e4ee65c143a3",
+      "parents": [
+        "8b3fad8e9c3ea8c41aaf9df1da6c165100f0810e"
+      ],
+      "date": "2026-12-14T06:10:53Z",
+      "author": "skuzadev",
+      "subject": "Extract host readers, Windows profile and path discovery from shared launcher checks"
+    },
+    {
+      "sha": "e856aca282ea31646e29d8fb21ff3f4c0fb33e34",
+      "parents": [
+        "5ba98a96c381a1e56b16fea9795599aa542c2e85",
+        "805ed887e5b1d9a0e853ae79940b73e72e1be01d"
+      ],
+      "date": "2026-12-14T06:10:47Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-shell-os' into launcher-ux"
+    },
+    {
+      "sha": "65c26eabd8509b9352b5b23345d6fe4879b182cd",
+      "parents": [
+        "0d40dccf7f5a990e5b32f581257f62cd44d0963e"
+      ],
+      "date": "2026-12-14T06:10:08Z",
+      "author": "skuzadev",
+      "subject": "Add previewed save imports and recovery, and combine PC checks with components"
+    },
+    {
+      "sha": "8b3fad8e9c3ea8c41aaf9df1da6c165100f0810e",
+      "parents": [
+        "ddd03dab787aa4d1539af1337b547dd70eeddb69"
+      ],
+      "date": "2026-12-14T06:08:48Z",
+      "author": "skuzadev",
+      "subject": "Split process planning, streaming, evidence and diagnosis behind the existing facade"
+    },
+    {
+      "sha": "805ed887e5b1d9a0e853ae79940b73e72e1be01d",
+      "parents": [
+        "5e4b6ed40608d0dd55f46dc96f56c251a4d3f3b7"
+      ],
+      "date": "2026-12-14T06:08:20Z",
+      "author": "skuzadev",
+      "subject": "Forward launcher requests to one owner and reserve the updater restart"
+    },
+    {
+      "sha": "ddd03dab787aa4d1539af1337b547dd70eeddb69",
+      "parents": [
+        "919fd696bac1659710150372eed4240941a7154b"
+      ],
+      "date": "2026-12-14T06:08:03Z",
+      "author": "skuzadev",
+      "subject": "Record Linux launcher parity cases and reviewed upstream revision"
+    },
+    {
+      "sha": "5ba98a96c381a1e56b16fea9795599aa542c2e85",
+      "parents": [
+        "919fd696bac1659710150372eed4240941a7154b",
+        "42c14dc4d39c76ad8f7ba8ce301982098db855fb"
+      ],
+      "date": "2026-12-14T06:07:34Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-logs' into launcher-ux"
+    },
+    {
+      "sha": "42c14dc4d39c76ad8f7ba8ce301982098db855fb",
+      "parents": [
+        "0d40dccf7f5a990e5b32f581257f62cd44d0963e"
+      ],
+      "date": "2026-12-14T06:06:56Z",
+      "author": "skuzadev",
+      "subject": "Filter launcher logs and show crash recovery steps on Play"
+    },
+    {
+      "sha": "919fd696bac1659710150372eed4240941a7154b",
+      "parents": [
+        "0b98c6db8e815b9fa59fb2669e22ddc2b04e77bf"
+      ],
+      "date": "2026-12-14T06:04:17Z",
+      "author": "skuzadev",
+      "subject": "Pin the crash field in the process-status contract after merging diagnostics"
+    },
+    {
+      "sha": "0b98c6db8e815b9fa59fb2669e22ddc2b04e77bf",
+      "parents": [
+        "0d40dccf7f5a990e5b32f581257f62cd44d0963e",
+        "3cab5430a9354c813c7c66531db56e3ec7d99377"
+      ],
+      "date": "2026-12-14T06:02:08Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-contracts' into launcher-ux"
+    },
+    {
+      "sha": "3cab5430a9354c813c7c66531db56e3ec7d99377",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T06:00:53Z",
+      "author": "skuzadev",
+      "subject": "Characterize Windows launcher contracts before platform extraction"
+    },
+    {
+      "sha": "5e4b6ed40608d0dd55f46dc96f56c251a4d3f3b7",
+      "parents": [
+        "46e6ba84c457e07121a06606d28b8ffef593bef6"
+      ],
+      "date": "2026-12-14T06:00:33Z",
+      "author": "skuzadev",
+      "subject": "Follow maximized windows across displays and report interface setup failures"
+    },
+    {
+      "sha": "46e6ba84c457e07121a06606d28b8ffef593bef6",
+      "parents": [
+        "0ec7f2b2589be7239e6151ac951fa334dca4e040"
+      ],
+      "date": "2026-12-14T05:59:00Z",
+      "author": "skuzadev",
+      "subject": "Preserve desktop links, verify removals and reject ambiguous GLib paths"
+    },
+    {
+      "sha": "0d40dccf7f5a990e5b32f581257f62cd44d0963e",
+      "parents": [
+        "3421aa3df5dd77e2f61f59003582a304a76d4e89",
+        "536a17337887477b42bf9a99f31d0079e72b6ff7"
+      ],
+      "date": "2026-12-14T05:53:27Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-diag' into launcher-ux"
+    },
+    {
+      "sha": "3421aa3df5dd77e2f61f59003582a304a76d4e89",
+      "parents": [
+        "4a468cb2243495b5e8f4e4351d5ddf52977dfde6",
+        "ddcd4b571b846fbd274139e960fdbaf6b737ba81"
+      ],
+      "date": "2026-12-14T05:53:27Z",
+      "author": "skuzadev",
+      "subject": "Merge branch 'launcher-ux-saves' into launcher-ux"
+    },
+    {
+      "sha": "ddcd4b571b846fbd274139e960fdbaf6b737ba81",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T05:50:57Z",
+      "author": "skuzadev",
+      "subject": "Back up and restore saves and preview slot imports in the launcher"
+    },
+    {
+      "sha": "536a17337887477b42bf9a99f31d0079e72b6ff7",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T05:50:31Z",
+      "author": "skuzadev",
+      "subject": "Classify Play failures and build redacted launcher diagnostics"
+    },
+    {
+      "sha": "4a468cb2243495b5e8f4e4351d5ddf52977dfde6",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T05:49:42Z",
+      "author": "skuzadev",
+      "subject": "Split launcher pages and route saves, system checks and logs through the new rail"
+    },
+    {
+      "sha": "0ec7f2b2589be7239e6151ac951fa334dca4e040",
+      "parents": [
+        "0585b4086b34ce767e0e2e16274ddab240ceba9a"
+      ],
+      "date": "2026-12-14T05:49:10Z",
+      "author": "skuzadev",
+      "subject": "Remember launcher window placement and add desktop quick play"
+    },
+    {
+      "sha": "0585b4086b34ce767e0e2e16274ddab240ceba9a",
+      "parents": [
+        "18918459d5c196a6a7704b281de2ac7b06334567"
+      ],
+      "date": "2026-12-14T00:20:44Z",
+      "author": "skuzadev",
+      "subject": "Release VODKA v0.7.1 with particle visibility fix, Linux launcher, shader preparation and stability fixes"
+    },
+    {
+      "sha": "18918459d5c196a6a7704b281de2ac7b06334567",
+      "parents": [
+        "0673050eb0602802b23df8b1fc091a2e3dac1c3d",
+        "48375ef5ee32387da94b93944a804ea3258cb59b"
+      ],
+      "date": "2026-12-13T17:15:46Z",
+      "author": "skuza-oss",
+      "subject": "Merge #1159 - Use integer tile flags for Radeon shadow classifiers"
+    },
+    {
+      "sha": "0673050eb0602802b23df8b1fc091a2e3dac1c3d",
+      "parents": [
+        "1261f8ff9e8ff3f333b5a95552c6581d78ad7699",
+        "8e08d4f0c49af0bd1219921b802c41168d9176e1"
+      ],
+      "date": "2026-12-13T17:14:51Z",
+      "author": "skuza-oss",
+      "subject": "Merge #1158 - Fold negated shader branch conditions to preserve Radeon sunlight"
+    },
+    {
+      "sha": "1261f8ff9e8ff3f333b5a95552c6581d78ad7699",
+      "parents": [
+        "0439dc864020138df9e894503d4a808a4a171ea8",
+        "360092badc21501c34129804080e4cf7ad3b54d1"
+      ],
+      "date": "2026-12-13T17:12:22Z",
+      "author": "skuza-oss",
+      "subject": "Merge #1161 - Skip the glass prepass by default on RDNA 2"
+    },
+    {
+      "sha": "0439dc864020138df9e894503d4a808a4a171ea8",
+      "parents": [
+        "ad61e45734ef790fe2de3f16e425eb566e48fc2d",
+        "11a5c0cf5cb06e5946847937ece608a7dedb2874"
+      ],
+      "date": "2026-12-13T17:11:29Z",
+      "author": "skuza-oss",
+      "subject": "Merge #1634 - Add an opt-out for owned-copy slab placement"
+    },
+    {
+      "sha": "11a5c0cf5cb06e5946847937ece608a7dedb2874",
+      "parents": [
+        "ad61e45734ef790fe2de3f16e425eb566e48fc2d"
+      ],
+      "date": "2026-12-13T16:22:50Z",
+      "author": "VGLALALA",
+      "subject": "gpu: gate ownedslab::place behind LARP_COPY_SLAB (default on)"
+    },
+    {
+      "sha": "360092badc21501c34129804080e4cf7ad3b54d1",
+      "parents": [
+        "48588e4528bd2fa1acd4bca4ef66ee5548b55f3f"
+      ],
+      "date": "2026-12-13T16:05:44Z",
+      "author": "VGLALALA",
+      "subject": "fix(pipeline): keep Navi 33 (0x73F0 / RX 7600M XT) in glass_safe_device"
+    },
+    {
+      "sha": "8e08d4f0c49af0bd1219921b802c41168d9176e1",
+      "parents": [
+        "7e2810013f49d22cdbe8abef67317de739a4b3f3"
+      ],
+      "date": "2026-12-13T16:04:40Z",
+      "author": "VGLALALA",
+      "subject": "test(shader): add unit test for branch_on_plain_conditions"
+    },
+    {
+      "sha": "48588e4528bd2fa1acd4bca4ef66ee5548b55f3f",
+      "parents": [
+        "ad61e45734ef790fe2de3f16e425eb566e48fc2d"
+      ],
+      "date": "2026-12-12T22:27:20Z",
+      "author": "VGLALALA",
+      "subject": "pipeline: exclude RDNA 2 from glass_safe_device to fix startup precompile hang"
+    },
+    {
+      "sha": "48375ef5ee32387da94b93944a804ea3258cb59b",
+      "parents": [
+        "ad61e45734ef790fe2de3f16e425eb566e48fc2d"
+      ],
+      "date": "2026-12-12T22:23:49Z",
+      "author": "VGLALALA",
+      "subject": "shader: enable R32_UINT classifier tile flags on AMD hosts by default"
+    },
+    {
+      "sha": "7e2810013f49d22cdbe8abef67317de739a4b3f3",
+      "parents": [
+        "ad61e45734ef790fe2de3f16e425eb566e48fc2d"
+      ],
+      "date": "2026-12-12T22:23:27Z",
+      "author": "VGLALALA",
+      "subject": "shader: fold negated branch conditions to avoid AMD shadow-tile miscompile"
+    },
+    {
+      "sha": "ad61e45734ef790fe2de3f16e425eb566e48fc2d",
+      "parents": [
+        "b41937665944205050d39aca516887a53b2796c9"
+      ],
+      "date": "2026-12-12T20:04:07Z",
+      "author": "skuza-oss",
+      "subject": "Release VODKA v0.7.0 with Radeon support, background saves and camera controls"
+    },
+    {
+      "sha": "b41937665944205050d39aca516887a53b2796c9",
+      "parents": [
+        "bc10254c728f673ff2db9bf5f17e9bb70537016b"
+      ],
+      "date": "2026-12-12T08:20:15Z",
+      "author": "skuzadev",
+      "subject": "Release VODKA v0.6.3 with responsive startup input and aligned DLSS reflection tiles"
+    },
+    {
+      "sha": "bc10254c728f673ff2db9bf5f17e9bb70537016b",
+      "parents": [
+        "f6e2b6cf5bf205d4faff399dcabe99beae51ea46"
+      ],
+      "date": "2026-12-12T07:12:23Z",
+      "author": "skuzadev",
+      "subject": "Release VODKA v0.6.2 with smoother zoom, Series S DLAA and launcher localization"
+    },
+    {
+      "sha": "f6e2b6cf5bf205d4faff399dcabe99beae51ea46",
+      "parents": [
+        "1cc3973cb08f2823cc179f7ab094d9cbafebc3e9"
+      ],
+      "date": "2026-12-12T03:30:16Z",
+      "author": "skuza-oss",
+      "subject": "Speed up DXC builds and check Windows builds, packaging and issue log links"
+    },
+    {
+      "sha": "1cc3973cb08f2823cc179f7ab094d9cbafebc3e9",
+      "parents": [
+        "51699541f9eabbb111141738ee2018c53d6f2192"
+      ],
+      "date": "2026-12-12T03:30:16Z",
+      "author": "skuza-oss",
+      "subject": "Use one shader filename check and keep file deletion out of bulk PC Setup fixes"
+    },
+    {
+      "sha": "51699541f9eabbb111141738ee2018c53d6f2192",
+      "parents": [
+        "957309f673432302cac73224bfb2434248c7a3c8",
+        "f00a768c538a5be79d21a14756370643091ad80c"
+      ],
+      "date": "2026-12-12T03:29:48Z",
+      "author": "skuza-oss",
+      "subject": "Merge #690 - perf(cli): report shader discovery and skip unrelated file reads on the second pass"
+    },
+    {
+      "sha": "957309f673432302cac73224bfb2434248c7a3c8",
+      "parents": [
+        "3cf01043b6128335398b671635b2b0aaf91c4ee3",
+        "b4006e4ef2fe535a52d0b6573db8499c7f1dd8c3"
+      ],
+      "date": "2026-12-12T03:29:48Z",
+      "author": "skuza-oss",
+      "subject": "Merge #683 - Route the mouse to the right stick in the van's slim jim break-in"
+    },
+    {
+      "sha": "3cf01043b6128335398b671635b2b0aaf91c4ee3",
+      "parents": [
+        "19af25fc969502a4e0c5908e90b5927ae7778807",
+        "8ad015a0c7f88bdddf682d7d1e55e93acaebbaee"
+      ],
+      "date": "2026-12-12T03:29:48Z",
+      "author": "skuza-oss",
+      "subject": "Merge #637 - fix(updater): preserve unrelated files when pruning retired shaders"
+    },
+    {
+      "sha": "19af25fc969502a4e0c5908e90b5927ae7778807",
+      "parents": [
+        "08647ef4861bf87071424fc5e6abf3918c3e126e",
+        "2e252a4c9143cb1743fbfa9533dabd7fab771ee7"
+      ],
+      "date": "2026-12-12T03:29:48Z",
+      "author": "skuza-oss",
+      "subject": "Merge #632 - fix(updater): reject incomplete releases before changing installed files"
+    },
+    {
+      "sha": "08647ef4861bf87071424fc5e6abf3918c3e126e",
+      "parents": [
+        "17e01db219a4f550ed9dc978eb777dd73a6b2875",
+        "b293c05f7f446d192aefd1a73c33aaba2a1d9e79"
+      ],
+      "date": "2026-12-12T03:29:47Z",
+      "author": "skuza-oss",
+      "subject": "Merge #398 - launcher: remove only shader files as foreign shaders"
+    },
+    {
+      "sha": "17e01db219a4f550ed9dc978eb777dd73a6b2875",
+      "parents": [
+        "a3afc7a9efc494d1eb05b530003071f0ca55211d",
+        "eb68b6c701461c0402ac010fafaf55f8b4af8075"
+      ],
+      "date": "2026-12-12T03:29:47Z",
+      "author": "skuza-oss",
+      "subject": "Merge #353 - launcher: allow esbuild's build script so pnpm 11+ installs (#320)"
+    },
+    {
+      "sha": "a3afc7a9efc494d1eb05b530003071f0ca55211d",
+      "parents": [
+        "88d765f726927340520885a15d95ec960cc3e2ce"
+      ],
+      "date": "2026-12-12T03:10:08Z",
+      "author": "skuza-oss",
+      "subject": "Restore nightclub lighting and reduce texture streaming stalls when aiming in v0.6.1"
+    },
+    {
+      "sha": "f00a768c538a5be79d21a14756370643091ad80c",
+      "parents": [
+        "88d765f726927340520885a15d95ec960cc3e2ce"
+      ],
+      "date": "2026-12-12T02:21:40Z",
+      "author": "Altroo",
+      "subject": "perf(cli): report shader discovery and skip unrelated file reads on the second pass"
+    },
+    {
+      "sha": "b4006e4ef2fe535a52d0b6573db8499c7f1dd8c3",
+      "parents": [
+        "88d765f726927340520885a15d95ec960cc3e2ce"
+      ],
+      "date": "2026-12-12T01:48:02Z",
+      "author": "joldibaev",
+      "subject": "Route the mouse to the right stick in the van's slim jim break-in"
+    },
+    {
+      "sha": "2e252a4c9143cb1743fbfa9533dabd7fab771ee7",
+      "parents": [
+        "88d765f726927340520885a15d95ec960cc3e2ce"
+      ],
+      "date": "2026-12-11T23:55:01Z",
+      "author": "Altroo",
+      "subject": "fix(updater): reject incomplete releases before changing installed files"
+    },
+    {
+      "sha": "8ad015a0c7f88bdddf682d7d1e55e93acaebbaee",
+      "parents": [
+        "88d765f726927340520885a15d95ec960cc3e2ce"
+      ],
+      "date": "2026-12-11T23:59:38Z",
+      "author": "Altroo",
+      "subject": "fix(updater): preserve unrelated files when pruning retired shaders"
+    },
+    {
+      "sha": "88d765f726927340520885a15d95ec960cc3e2ce",
+      "parents": [
+        "3db3d9524b7399e529467a23b96ea8cb3d786c0b"
+      ],
+      "date": "2026-12-11T22:08:43Z",
+      "author": "skuza-oss",
+      "subject": "Reduce texture streaming stalls and avoid initializing the GPU on CPU fence waits"
+    },
+    {
+      "sha": "3db3d9524b7399e529467a23b96ea8cb3d786c0b",
+      "parents": [
+        "21857178b620437ecbfa3da9e566d710083ceb1a"
+      ],
+      "date": "2026-12-11T21:28:19Z",
+      "author": "skuza-oss",
+      "subject": "Preload blocking dispatches and prior draws before opening cutscenes"
+    },
+    {
+      "sha": "21857178b620437ecbfa3da9e566d710083ceb1a",
+      "parents": [
+        "cb3fe319d1f8685b1182b2307217c3e5d75b157a"
+      ],
+      "date": "2026-12-11T21:09:27Z",
+      "author": "skuza-oss",
+      "subject": "Serialize replacement shader writes shared by test and release builds"
+    },
+    {
+      "sha": "cb3fe319d1f8685b1182b2307217c3e5d75b157a",
+      "parents": [
+        "360e65aa5a63219f66bd14a9d77a39d0209106ff"
+      ],
+      "date": "2026-12-11T21:07:28Z",
+      "author": "skuza-oss",
+      "subject": "Prepare VODKA 0.6.0 and preserve custom files during uninstall"
+    },
+    {
+      "sha": "360e65aa5a63219f66bd14a9d77a39d0209106ff",
+      "parents": [
+        "a20751343fceef86aad60e6e8bd4bfb7b81f1d9b"
+      ],
+      "date": "2026-12-11T21:07:28Z",
+      "author": "skuza-oss",
+      "subject": "Improve camera prediction, keep Frame Warp INI-only and adapt Tequila scheduling and hitch diagnostics"
+    },
+    {
+      "sha": "a20751343fceef86aad60e6e8bd4bfb7b81f1d9b",
+      "parents": [
+        "09a4fe7e38e234d598dddac0a64d7bb23455bba4"
+      ],
+      "date": "2026-12-11T19:37:51Z",
+      "author": "skuza-oss",
+      "subject": "refactor(framewarp): Reflex 2 only with 4-matrix gather, per-frame input sync, and online camera calibration"
+    },
+    {
+      "sha": "09a4fe7e38e234d598dddac0a64d7bb23455bba4",
+      "parents": [
+        "7240810e0fadaf8247d2bd959f243448bcc8fce9"
+      ],
+      "date": "2026-12-11T18:47:26Z",
+      "author": "skuza-oss",
+      "subject": "feat(overlay): show live Frame Warp backend, latency shaved, GPU cost, and async FPS in expanded overlay"
+    },
+    {
+      "sha": "7240810e0fadaf8247d2bd959f243448bcc8fce9",
+      "parents": [
+        "a1070b553f109dddb0d7e3a2900697c19b7f4aa7"
+      ],
+      "date": "2026-12-11T18:15:49Z",
+      "author": "skuza-oss",
+      "subject": "feat(gpu): preload drawn and shadow-caster graphics_no_depth PSOs at startup"
+    },
+    {
+      "sha": "a1070b553f109dddb0d7e3a2900697c19b7f4aa7",
+      "parents": [
+        "3c70b8faa77a5f3dd0bd839cfd111d8225116c7d"
+      ],
+      "date": "2026-12-11T17:54:59Z",
+      "author": "skuza-oss",
+      "subject": "framewarp: split look-block and menu locks so controller-only play warps cleanly"
+    },
+    {
+      "sha": "3c70b8faa77a5f3dd0bd839cfd111d8225116c7d",
+      "parents": [
+        "a446760e702abc77237a4318b7e7b2a2539c1b73"
+      ],
+      "date": "2026-12-11T17:29:35Z",
+      "author": "skuza-oss",
+      "subject": "feat(gpu): experimental native Frame Warp (NVIDIA Reflex 2 NGX + D3D12 Compute + Async Reprojection, off by default)"
+    },
+    {
+      "sha": "a446760e702abc77237a4318b7e7b2a2539c1b73",
+      "parents": [
+        "05788f5ee312a4262c2dbdf27cdefb12c097ef73"
+      ],
+      "date": "2026-12-11T16:57:14Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 8.1: fix execute_own copy-queue UAF (0x887A0006), restore MOST_PENDING_CLOSES=64, add DRED=hw and LARP_ALIAS_TILED=0"
+    },
+    {
+      "sha": "05788f5ee312a4262c2dbdf27cdefb12c097ef73",
+      "parents": [
+        "d29b40a85bc365f48fc734868b724cc357fd8242"
+      ],
+      "date": "2026-12-11T15:11:20Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 8: port LarpCity RT fixes (#2004 meshlet bounds + NaN/Inf BLAS sanitize, #5484 deduped rt::copied barriers, #5507 cross-queue RT test)"
+    },
+    {
+      "sha": "d29b40a85bc365f48fc734868b724cc357fd8242",
+      "parents": [
+        "bc76e826a4081f619b1b57f89ca07c522dc780d0"
+      ],
+      "date": "2026-12-11T14:49:03Z",
+      "author": "skuza-oss",
+      "subject": "Revert \"v0.6.0 Wave 4: OceanDrive LDS barrier elision (8fcedacedb), wave/load opts (9ab93c2d26, 406926bfda), RT accept-first-hit, 6d7fe774 compute cleanup\""
+    },
+    {
+      "sha": "bc76e826a4081f619b1b57f89ca07c522dc780d0",
+      "parents": [
+        "f66e98a0e5e914ea48534fd830407f7f2852dcd4"
+      ],
+      "date": "2026-12-11T14:22:04Z",
+      "author": "skuza-oss",
+      "subject": "build: add per-user NSIS VODKA-Setup.exe installer alongside vodka-win64.zip"
+    },
+    {
+      "sha": "f66e98a0e5e914ea48534fd830407f7f2852dcd4",
+      "parents": [
+        "a7e276ff6e8396576235ed439843c182a0c47c63"
+      ],
+      "date": "2026-12-11T14:15:45Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 7: PR #443 shoreline blue-fringe fix (tiled+placed), heapfeed sleep backoff, keep DLSS SR with RR, default ABOVE_NORMAL (no MMCSS inversion), Fat LTO"
+    },
+    {
+      "sha": "a7e276ff6e8396576235ed439843c182a0c47c63",
+      "parents": [
+        "ab873b899cdee6d0307eb80d6f22a9235f83369d"
+      ],
+      "date": "2026-12-11T13:52:41Z",
+      "author": "skuza-oss",
+      "subject": "docs: remove explicit title name references from CHANGELOG and README"
+    },
+    {
+      "sha": "b293c05f7f446d192aefd1a73c33aaba2a1d9e79",
+      "parents": [
+        "8c65543e1b02bdb7c3c84e28a6f285f5685c7121"
+      ],
+      "date": "2026-12-11T11:44:57Z",
+      "author": "rinsrevenge",
+      "subject": "launcher: remove only shader files as foreign shaders"
+    },
+    {
+      "sha": "eb68b6c701461c0402ac010fafaf55f8b4af8075",
+      "parents": [
+        "8c65543e1b02bdb7c3c84e28a6f285f5685c7121"
+      ],
+      "date": "2026-12-11T10:37:34Z",
+      "author": "rinsrevenge",
+      "subject": "launcher: allow esbuild's build script so pnpm 11+ installs (#320)"
+    },
+    {
+      "sha": "ab873b899cdee6d0307eb80d6f22a9235f83369d",
+      "parents": [
+        "682ed12c2d533719cfba955163f6968e86efb4c1"
+      ],
+      "date": "2026-12-11T09:49:18Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 6C: fix #5693 copy-queue vs alias-pool tile-mapping race (signal tiles_fence + flush poolheap before small_send/texture_send)"
+    },
+    {
+      "sha": "682ed12c2d533719cfba955163f6968e86efb4c1",
+      "parents": [
+        "ddc2baa2c77b9b428527d49096c7de5d26d60289"
+      ],
+      "date": "2026-12-11T09:32:20Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 6B: port LarpCity #5479 GPU compute BC texture detiling (LARP_GPU_DETILE)"
+    },
+    {
+      "sha": "ddc2baa2c77b9b428527d49096c7de5d26d60289",
+      "parents": [
+        "c0014e159a7f31ec1e0e8728cb559c6ebf15cb06"
+      ],
+      "date": "2026-12-11T09:26:48Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 6A: fix #5707 direct VRAM write post-cut, memcpy-order, and objdirect epoch races"
+    },
+    {
+      "sha": "c0014e159a7f31ec1e0e8728cb559c6ebf15cb06",
+      "parents": [
+        "580324948f1c188c7a80567ce93b1b88a44de4ba"
+      ],
+      "date": "2026-12-11T08:52:04Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 5: FIFO async submission (#5706 LARP_SUBMIT_AHEAD) + OceanDrive 6697dff15287e544 volumetric froxel shader"
+    },
+    {
+      "sha": "580324948f1c188c7a80567ce93b1b88a44de4ba",
+      "parents": [
+        "cab1ce00643cced27caf79deff89a4fe052b070a"
+      ],
+      "date": "2026-12-11T07:57:27Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 4: OceanDrive LDS barrier elision (8fcedacedb), wave/load opts (9ab93c2d26, 406926bfda), RT accept-first-hit, 6d7fe774 compute cleanup"
+    },
+    {
+      "sha": "cab1ce00643cced27caf79deff89a4fe052b070a",
+      "parents": [
+        "3fa131b1337ff081e82a17acf125131ac504b68c"
+      ],
+      "date": "2026-12-11T07:20:31Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 3.1: gate texture compaction on VRAM budget pressure (within 256 MiB of target)"
+    },
+    {
+      "sha": "3fa131b1337ff081e82a17acf125131ac504b68c",
+      "parents": [
+        "505b2e62e4605b837b7d8a7e315f61ae3bca80c7"
+      ],
+      "date": "2026-12-11T07:07:49Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 3: streamed texture heap compaction (#5691) + DXIL shedding (DarlingLucia 03ad2d8)"
+    },
+    {
+      "sha": "505b2e62e4605b837b7d8a7e315f61ae3bca80c7",
+      "parents": [
+        "ec760feb53f688042168336e2817b998510d3dee"
+      ],
+      "date": "2026-12-11T06:33:09Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 2: direct VRAM writes (#5707), OceanDrive barrier merge & host hots (58d4718b8b), RT scoped UAV barriers"
+    },
+    {
+      "sha": "ec760feb53f688042168336e2817b998510d3dee",
+      "parents": [
+        "8c65543e1b02bdb7c3c84e28a6f285f5685c7121"
+      ],
+      "date": "2026-12-11T06:05:01Z",
+      "author": "skuza-oss",
+      "subject": "v0.6.0 Wave 1: sparse alias-pool (#5693), fixed-heap sizing (#5692), mimalloc tuning, #5399, #5646, #266"
+    },
+    {
+      "sha": "8c65543e1b02bdb7c3c84e28a6f285f5685c7121",
+      "parents": [
+        "901ec6ca149c3440dbd732abfc98f64d00438ffe"
+      ],
+      "date": "2026-12-11T05:02:07Z",
+      "author": "skuza-oss",
+      "subject": "v0.5.5: warm pipeline manifest, red smoke fix, RR moire fix, XeSS ini fix, 16:10, languages & launcher polish"
+    },
+    {
+      "sha": "901ec6ca149c3440dbd732abfc98f64d00438ffe",
+      "parents": [
+        "79a6612bbd9483e5804c3438342529732dd5f965"
+      ],
+      "date": "2026-12-11T00:49:37Z",
+      "author": "skuza-oss",
+      "subject": "release: v0.5.4 - 8GB VRAM DLSS-G hotfix, 32GB compile RAM guard (#239) & PC Setup pagefile drive fix (#236)"
+    },
+    {
+      "sha": "79a6612bbd9483e5804c3438342529732dd5f965",
+      "parents": [
+        "cde79c760c924f77c7e28f10321a2967e98394f8"
+      ],
+      "date": "2026-12-11T00:03:49Z",
+      "author": "skuza-oss",
+      "subject": "release: v0.5.3 - stability, mouse smoothness, water halo/makeup visual fixes, GPU crash fixes & faster startup compiles"
+    },
+    {
+      "sha": "cde79c760c924f77c7e28f10321a2967e98394f8",
+      "parents": [
+        "9ce1d887eb00ee79cb7f100540f69634b7e74a04"
+      ],
+      "date": "2026-12-10T21:48:05Z",
+      "author": "skuza-oss",
+      "subject": "shader: fix mirror makeup turning the face dark and glossy (port larp #3260 + #3261, issue #3259)"
+    },
+    {
+      "sha": "9ce1d887eb00ee79cb7f100540f69634b7e74a04",
+      "parents": [
+        "490597cddb455984a980e47b3618e91a449dcfad"
+      ],
+      "date": "2026-12-10T20:13:34Z",
+      "author": "skuza-oss",
+      "subject": "release: v0.5.2 - DLSS FG pacing fix, explicit VSync, COM UAF fix, RT compaction, weather fix & PRs #150-#154"
+    },
+    {
+      "sha": "490597cddb455984a980e47b3618e91a449dcfad",
+      "parents": [
+        "f57e5a411579db2e26a36be780c8c8ae8c1424bc"
+      ],
+      "date": "2026-12-10T17:51:34Z",
+      "author": "skuza-oss",
+      "subject": "Safeguard against foreign shader-replace packs causing black 3D world"
+    },
+    {
+      "sha": "f57e5a411579db2e26a36be780c8c8ae8c1424bc",
+      "parents": [
+        "6185e400f38e35ee6d71060fb584735675ac58ee"
+      ],
+      "date": "2026-12-10T17:26:16Z",
+      "author": "skuza-oss",
+      "subject": "release: v0.5.1 - fix audio crackling & frame-pacing regressions (0% shader cache impact)"
+    },
+    {
+      "sha": "6185e400f38e35ee6d71060fb584735675ac58ee",
+      "parents": [
+        "5841e66da610126160fbd9020d6b5ca03c5869c4"
+      ],
+      "date": "2026-12-10T16:21:58Z",
+      "author": "skuza-oss",
+      "subject": "chore(launcher): update Cargo.lock version to 0.5.0"
+    },
+    {
+      "sha": "5841e66da610126160fbd9020d6b5ca03c5869c4",
+      "parents": [
+        "822b03306d21b5077e0be969df67875a65fb55b1",
+        "968eb932ad0c09525be7150d760f3f6bd810d0b3"
+      ],
+      "date": "2026-12-10T16:21:40Z",
+      "author": "skuza-oss",
+      "subject": "Merge branch 'perf/city-cpu-sprint2' for v0.5.0"
+    },
+    {
+      "sha": "968eb932ad0c09525be7150d760f3f6bd810d0b3",
+      "parents": [
+        "4da4a90ba53fd975cbc893434c17468b15d02168"
+      ],
+      "date": "2026-12-10T16:21:37Z",
+      "author": "skuza-oss",
+      "subject": "release: v0.5.0 + pre-release fixes (PR #142 RTX 50 white cutscenes, #145 tearing toggle, #144 20 FPS cap, #122 20s stall stacks)"
+    },
+    {
+      "sha": "4da4a90ba53fd975cbc893434c17468b15d02168",
+      "parents": [
+        "5120b1b8c2fcae4c414fb19581ce2efac5b535df"
+      ],
+      "date": "2026-12-10T15:57:08Z",
+      "author": "skuza-oss",
+      "subject": "fix(dlssfg): overhaul Streamline DLSS-G pacing, queue proxying, and camera validation"
+    },
+    {
+      "sha": "5120b1b8c2fcae4c414fb19581ce2efac5b535df",
+      "parents": [
+        "f12cd372c7b52b3813c2f1d384f1af2175028aaf"
+      ],
+      "date": "2026-12-10T14:44:07Z",
+      "author": "skuza-oss",
+      "subject": "fix(gpu): throttle bulk pipeline compile workers on low Windows commit headroom (#129) + LARP_PIPELINE_WORKERS override"
+    },
+    {
+      "sha": "f12cd372c7b52b3813c2f1d384f1af2175028aaf",
+      "parents": [
+        "b69e8666efa5e482cb1d79c4b91fb0c4f1fa6a12"
+      ],
+      "date": "2026-12-10T14:31:44Z",
+      "author": "skuza-oss",
+      "subject": "feat+fix: full Intel XeSS 3.0.2 UI & runtime download, pre-release fixes (#109, #66, #67, #96, #121, #95, #42, #122, #119, #79, #60)"
+    },
+    {
+      "sha": "b69e8666efa5e482cb1d79c4b91fb0c4f1fa6a12",
+      "parents": [
+        "9ac7af7ca49d88aaa62e64c9991a6f92f14892d4",
+        "822b03306d21b5077e0be969df67875a65fb55b1"
+      ],
+      "date": "2026-12-10T14:23:51Z",
+      "author": "skuza-oss",
+      "subject": "Merge remote-tracking branch 'origin/main' into perf/city-cpu-sprint2"
+    },
+    {
+      "sha": "822b03306d21b5077e0be969df67875a65fb55b1",
+      "parents": [
+        "9597fa11ea7003863ccc84b347d3ffd0da81a195"
+      ],
+      "date": "2026-12-10T14:23:49Z",
+      "author": "skuza-oss",
+      "subject": "ci: add anti-malware comment guard workflow (#97)"
+    },
+    {
+      "sha": "9597fa11ea7003863ccc84b347d3ffd0da81a195",
+      "parents": [
+        "848fc9501ff59cd7e23700aa13e953bd43b6eb8c",
+        "e414efc7ed01ab849f36b6d00ec4f9e17a79bcde"
+      ],
+      "date": "2026-12-10T14:23:45Z",
+      "author": "skuza-oss",
+      "subject": "Merge pull request #82 from troyhayes/fix/ultrawide-auto-res-dpi"
+    },
+    {
+      "sha": "848fc9501ff59cd7e23700aa13e953bd43b6eb8c",
+      "parents": [
+        "7c48fd881afb6aaca5a5056d15de48be23c5f0e1",
+        "565a1c43e4294c09c2e19e52f880dfd30723ece4"
+      ],
+      "date": "2026-12-10T14:23:40Z",
+      "author": "skuza-oss",
+      "subject": "Merge pull request #74 from SixEyedVixen/fix/get-runtimes-curl"
+    },
+    {
+      "sha": "9ac7af7ca49d88aaa62e64c9991a6f92f14892d4",
+      "parents": [
+        "bd7ba0ded03df2585767a6df6da85f8afab74bc0"
+      ],
+      "date": "2026-12-10T10:48:32Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Wave 8 - opt-in D3D compiler prio (fix 3.9s stall), batch-stealing & priority-promoted thin::submitted, zero-alloc sendprep quick_weight, minimal-span SetRoot32BitConstants, own_table_cache + byte_views tables_done fix, skip non-uploaded VB/IB used_by"
+    },
+    {
+      "sha": "bd7ba0ded03df2585767a6df6da85f8afab74bc0",
+      "parents": [
+        "2d1dc514a7b579da8930c9c19357d4967f47db0d"
+      ],
+      "date": "2026-12-10T05:30:58Z",
+      "author": "skuza-oss",
+      "subject": "feat(launcher): World & Performance section (draw distance, crowd, traffic density)"
+    },
+    {
+      "sha": "2d1dc514a7b579da8930c9c19357d4967f47db0d",
+      "parents": [
+        "abd2817bf8491463417ae187a838944ce23ecca9"
+      ],
+      "date": "2026-12-10T09:05:56Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Wave 6+7 - BELOW_NORMAL D3D bg compiler prio, zero-syscall rt::read, skip table_reading RwLock on standing fast path, hoisted draw heap ctx, byte_views cache (~2500 SRVs/frame), 2KB/1MB heapfeed gap coalescing, single-lock thin chunk loop, VB/IB dedup"
+    },
+    {
+      "sha": "abd2817bf8491463417ae187a838944ce23ecca9",
+      "parents": [
+        "8f5d90d34ceab2284688ee102194adda8a56944d"
+      ],
+      "date": "2026-12-10T08:04:09Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Wave 5 - ToolHelp32 D3D Background Thread throttling, O(log N) drivercache VAS scan, 4-worker requested PSO drain, lock-free resource::hosted, 16B scratch_words + expanded zero-copy stage_lists, fast stage::quick, zero-syscall bvh::arena_entry, zero-alloc used_pipeline"
+    },
+    {
+      "sha": "8f5d90d34ceab2284688ee102194adda8a56944d",
+      "parents": [
+        "f9be808f829e26fb5c53dd781f42aa939c0cce2d",
+        "7c48fd881afb6aaca5a5056d15de48be23c5f0e1"
+      ],
+      "date": "2026-12-10T07:40:07Z",
+      "author": "skuza-oss",
+      "subject": "Merge branch 'main' into perf/city-cpu-sprint2"
+    },
+    {
+      "sha": "f9be808f829e26fb5c53dd781f42aa939c0cce2d",
+      "parents": [
+        "225e47f8ad50dae9cbc37cb2e0bc9956072f5c7a"
+      ],
+      "date": "2026-12-10T05:18:26Z",
+      "author": "skuza-oss",
+      "subject": "fix(gpu): remove illegal SetResidencyPriority on placed mip textures (0x887A0001 on Alt-Tab/85% VRAM) and exclude execute_own from coalesce_sends"
+    },
+    {
+      "sha": "225e47f8ad50dae9cbc37cb2e0bc9956072f5c7a",
+      "parents": [
+        "43d60e81d818077dfbbbf09c90184da04ab766d0"
+      ],
+      "date": "2026-12-10T04:39:20Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Phase 4 - empirical 6-translator 6C default (+2.2 FPS), lock-free WAITING_LEN, live draw/crowd/traffic sliders (#2563)"
+    },
+    {
+      "sha": "43d60e81d818077dfbbbf09c90184da04ab766d0",
+      "parents": [
+        "0208882fda7bc255d4723daf8fc0a516fb95af52"
+      ],
+      "date": "2026-12-10T04:21:28Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Phase 3 - lock-free HostHeap::make_from fast path, zero-clone rt::live, 8GB VRAM shield (#4650+cold residency), LRU shape_number, apu/dsp FTZ_DAZ"
+    },
+    {
+      "sha": "0208882fda7bc255d4723daf8fc0a516fb95af52",
+      "parents": [
+        "a89d025b3f7fccf3d2a0b4e256272c6720c162b2"
+      ],
+      "date": "2026-12-10T04:18:15Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Phase 2 - coalesce sends ON, O(1) wave-batched mips_send, early tex ahead, adaptive sendprep, 4-class dstorage, console_insn decay"
+    },
+    {
+      "sha": "a89d025b3f7fccf3d2a0b4e256272c6720c162b2",
+      "parents": [
+        "6ccc959a94cf775cbf70cd5a79c69ec232a123ea"
+      ],
+      "date": "2026-12-10T04:14:49Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Phase 1 - 6C scheduler pack, NVIDIA compiler throttling, AVX2 safecopy, lock-free heaps, NtQuery overlay"
+    },
+    {
+      "sha": "e414efc7ed01ab849f36b6d00ec4f9e17a79bcde",
+      "parents": [
+        "7c48fd881afb6aaca5a5056d15de48be23c5f0e1"
+      ],
+      "date": "2026-12-10T04:10:45Z",
+      "author": "troyhayes",
+      "subject": "fix(ultrawide): auto_res reads the monitor's real size under display scaling"
+    },
+    {
+      "sha": "6ccc959a94cf775cbf70cd5a79c69ec232a123ea",
+      "parents": [
+        "82fd3875d05a4b7c9e46a1bc28cfa721853225c9"
+      ],
+      "date": "2026-12-10T03:15:33Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu): Wave 3 original CPU optimizations (zero-copy standing table fast path, SoA Memo16, inline carried, HostList::uses MRU cache)"
+    },
+    {
+      "sha": "82fd3875d05a4b7c9e46a1bc28cfa721853225c9",
+      "parents": [
+        "45c0aaf97ced56fd249a11e8dcd5c3e3f04e466b"
+      ],
+      "date": "2026-12-10T03:08:32Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu): Wave 2B — barrier-aware sharded heapfeed coalescer, 128B unrolled AVX2 safecopy, stage_lists/stand fast paths"
+    },
+    {
+      "sha": "565a1c43e4294c09c2e19e52f880dfd30723ece4",
+      "parents": [
+        "7c48fd881afb6aaca5a5056d15de48be23c5f0e1"
+      ],
+      "date": "2026-12-10T03:05:04Z",
+      "author": "SixEyedVixen",
+      "subject": "fix(scripts): take the first curl.exe / dxc.exe on PATH"
+    },
+    {
+      "sha": "45c0aaf97ced56fd249a11e8dcd5c3e3f04e466b",
+      "parents": [
+        "8d16ed318529dd5a9f2bbe4fd8048b3b99f48f2f"
+      ],
+      "date": "2026-12-10T03:01:28Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu): Wave 2 original CPU optimizations (sharded heapfeed coalescer, sharded draw counters, HostList dirty mask & zero-alloc submit)"
+    },
+    {
+      "sha": "8d16ed318529dd5a9f2bbe4fd8048b3b99f48f2f",
+      "parents": [
+        "570d8d68a7b14afe86f1c6376f5a9917a529ad55"
+      ],
+      "date": "2026-12-10T02:43:34Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): Wave 1 original VODKA CPU opts (Memo span MRU, direct persistent tables, tagged SHAPE_INDEX, TSO read_record, TLS thin pool, drivercache fix)"
+    },
+    {
+      "sha": "7c48fd881afb6aaca5a5056d15de48be23c5f0e1",
+      "parents": [
+        "3fa1cddc992a143af109dca5a9881ab104737e1c"
+      ],
+      "date": "2026-12-10T02:38:21Z",
+      "author": "skuza-oss",
+      "subject": "fix(release): keep a single build ID an array"
+    },
+    {
+      "sha": "3fa1cddc992a143af109dca5a9881ab104737e1c",
+      "parents": [
+        "434e9d2435ad50146f8b4d85b98a4df653a77da8"
+      ],
+      "date": "2026-12-10T02:35:40Z",
+      "author": "skuza-oss",
+      "subject": "fix(larp): keep the build-ID marker in vodka.exe under fat LTO"
+    },
+    {
+      "sha": "434e9d2435ad50146f8b4d85b98a4df653a77da8",
+      "parents": [
+        "9edb0064b313acc1e7eb2811ef30c7a539bbcd96"
+      ],
+      "date": "2026-12-10T02:26:17Z",
+      "author": "skuza-oss",
+      "subject": "fix(release): judge build steps by exit code, not stderr"
+    },
+    {
+      "sha": "9edb0064b313acc1e7eb2811ef30c7a539bbcd96",
+      "parents": [
+        "e665d89eacae7f8e941bc63c071a7d7d4609ad97"
+      ],
+      "date": "2026-12-10T02:25:53Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): VODKA v0.4.15 — repackage with the right vodka.exe, build-ID release guard"
+    },
+    {
+      "sha": "570d8d68a7b14afe86f1c6376f5a9917a529ad55",
+      "parents": [
+        "6d08b4deb60ee48fc2fb248d65d1a0fea0d3e803"
+      ],
+      "date": "2026-12-10T01:38:46Z",
+      "author": "skuza-oss",
+      "subject": "perf+fix: CFG simplification (#3758) in DXIL opt, dedicated pagefile OOM (os error 1455) crash banner + low-free-space check"
+    },
+    {
+      "sha": "6d08b4deb60ee48fc2fb248d65d1a0fea0d3e803",
+      "parents": [
+        "b199bad002c315a5f22b49f92a6954bc0768a084"
+      ],
+      "date": "2026-12-10T01:28:50Z",
+      "author": "skuza-oss",
+      "subject": "perf(shader+cpu): OceanDrive fold_simple_diamonds + 4-lane descriptor load, comment-insensitive shader cache hash, default-on deferred lists + async compute"
+    },
+    {
+      "sha": "b199bad002c315a5f22b49f92a6954bc0768a084",
+      "parents": [
+        "a6ec2224bf3268a44305d62939ee0afccbf0660e"
+      ],
+      "date": "2026-12-10T01:13:00Z",
+      "author": "skuza-oss",
+      "subject": "feat+perf: Intel XeSS SR + XeSS FG (2x-4x) + launcher UI, lock-free DONE_WAITERS (#4037)"
+    },
+    {
+      "sha": "a6ec2224bf3268a44305d62939ee0afccbf0660e",
+      "parents": [
+        "e29d946a06ed65e1d8ce88f962cd99496af973d8"
+      ],
+      "date": "2026-12-10T01:06:15Z",
+      "author": "skuza-oss",
+      "subject": "perf(cpu): deferred MT command lists (#3863), AVX2 safecopy, OMSetRenderTargets dedup, 250us spin, DStorage NORMAL prio"
+    },
+    {
+      "sha": "e29d946a06ed65e1d8ce88f962cd99496af973d8",
+      "parents": [
+        "15624f22edd6155e55fd2d24ea3e0517968c8a91"
+      ],
+      "date": "2026-12-10T01:00:52Z",
+      "author": "skuza-oss",
+      "subject": "perf+fix: FG overlay FPS fallback after Alt-Tab, cold compile shader dedup (#4434), WaitOnAddress fence wait (#4477)"
+    },
+    {
+      "sha": "15624f22edd6155e55fd2d24ea3e0517968c8a91",
+      "parents": [
+        "e665d89eacae7f8e941bc63c071a7d7d4609ad97"
+      ],
+      "date": "2026-12-10T00:28:14Z",
+      "author": "skuza-oss",
+      "subject": "perf+fix: Alt-Tab FG rearm, batched pipeline COM holds (#4234), heap scratch reuse (#3118), parallel shader index (#4038)"
+    },
+    {
+      "sha": "e665d89eacae7f8e941bc63c071a7d7d4609ad97",
+      "parents": [
+        "aeac9670024db4b2188e41cc43c12ece5914ccf2"
+      ],
+      "date": "2026-12-10T00:02:36Z",
+      "author": "skuza-oss",
+      "subject": "fix(launcher): prevent vodka-launcher.exe from recursively spawning itself (#32)"
+    },
+    {
+      "sha": "aeac9670024db4b2188e41cc43c12ece5914ccf2",
+      "parents": [
+        "b957aa72bba5532484110da6c2475c6346c0c9cb"
+      ],
+      "date": "2026-12-09T23:01:53Z",
+      "author": "skuza-oss",
+      "subject": "feat(launcher): context-aware GPU reset error banner with one-click missing-fixes button"
+    },
+    {
+      "sha": "b957aa72bba5532484110da6c2475c6346c0c9cb",
+      "parents": [
+        "1b40b82a96fb1368df3890b56cb41384bc86eb1c"
+      ],
+      "date": "2026-12-09T22:36:35Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): VODKA v0.4.14 — City CPU Pack, DualSense triggers/haptics, DLAA/UQ, Simple F9 overlay, tutorial prompt fix"
+    },
+    {
+      "sha": "1b40b82a96fb1368df3890b56cb41384bc86eb1c",
+      "parents": [
+        "7dc7e7e8bec0ab1ddab449eb0d69ab14075fe94f",
+        "0a58b0793ac2d7a81f0eba12856ffda568e5d2d8"
+      ],
+      "date": "2026-12-09T22:33:39Z",
+      "author": "skuza-oss",
+      "subject": "Merge pull request #46 from endcerro/feat/dlaa-native-mode"
+    },
+    {
+      "sha": "7dc7e7e8bec0ab1ddab449eb0d69ab14075fe94f",
+      "parents": [
+        "9b6eecb2712b05f70f436561fdf84c13edd81531"
+      ],
+      "date": "2026-12-09T19:52:41Z",
+      "author": "skuza-oss",
+      "subject": "input: DualSense adaptive triggers, PS5 rumble, light bar and haptics (ported from LarpCity)"
+    },
+    {
+      "sha": "9b6eecb2712b05f70f436561fdf84c13edd81531",
+      "parents": [
+        "682324b983cb97ff99b9f62ac58497bcca8785d3"
+      ],
+      "date": "2026-12-09T22:04:18Z",
+      "author": "skuza-oss",
+      "subject": "fix(formats): mark row-band detile closure mut"
+    },
+    {
+      "sha": "682324b983cb97ff99b9f62ac58497bcca8785d3",
+      "parents": [
+        "bcda79bda6e29e756bcb60dd17c4a03e30eb623a"
+      ],
+      "date": "2026-12-08T23:20:59Z",
+      "author": "skuza-oss",
+      "subject": "perf(hle,formats,gpu): port Bandaid Tier 1 CPU pack (libdeflate, libopus, XMA VLC, arena keep)"
+    },
+    {
+      "sha": "bcda79bda6e29e756bcb60dd17c4a03e30eb623a",
+      "parents": [
+        "fb9c548d3625c119561780e0c21ef8f8f5184d88"
+      ],
+      "date": "2026-12-09T22:02:11Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,loader,formats): port 8-shard heapfeed (#3859), pager backoff (#3746), Intel CLZERO patch (#4648), MT detile (#3635)"
+    },
+    {
+      "sha": "fb9c548d3625c119561780e0c21ef8f8f5184d88",
+      "parents": [
+        "71d68b8d1b46bdc8b5c2198771e8c8999bbbda2e"
+      ],
+      "date": "2026-12-09T10:23:13Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu): prototype LARP_ALIAS_DIRECT and LARP_ASYNC_COMPUTE for A/B benchmarking"
+    },
+    {
+      "sha": "0a58b0793ac2d7a81f0eba12856ffda568e5d2d8",
+      "parents": [
+        "c0404100d3bb020c7d4ae9b14c5f32d332e744b4"
+      ],
+      "date": "2026-12-09T20:54:27Z",
+      "author": "endcerro",
+      "subject": "Ultra Quality: tell NGX MaxQuality, not UltraQuality"
+    },
+    {
+      "sha": "c0404100d3bb020c7d4ae9b14c5f32d332e744b4",
+      "parents": [
+        "5fc8088dc3e34d458e5c26dc8868c770b4f578f9"
+      ],
+      "date": "2026-12-09T20:38:48Z",
+      "author": "endcerro",
+      "subject": "Ultra Quality upscaler mode (0.77)"
+    },
+    {
+      "sha": "5fc8088dc3e34d458e5c26dc8868c770b4f578f9",
+      "parents": [
+        "71d68b8d1b46bdc8b5c2198771e8c8999bbbda2e"
+      ],
+      "date": "2026-12-09T19:55:30Z",
+      "author": "endcerro",
+      "subject": "Native / DLAA upscaler mode (Series X only)"
+    },
+    {
+      "sha": "71d68b8d1b46bdc8b5c2198771e8c8999bbbda2e",
+      "parents": [
+        "0e0b3ca9e1e6f253945774b17d1c3aa9f2a23bd7"
+      ],
+      "date": "2026-12-09T19:06:07Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.13: ultrawide, CPU in the overlay"
+    },
+    {
+      "sha": "0e0b3ca9e1e6f253945774b17d1c3aa9f2a23bd7",
+      "parents": [
+        "d766df8fb629ec8488be340b799fd978cf1e392f"
+      ],
+      "date": "2026-12-09T19:06:07Z",
+      "author": "skuza-oss",
+      "subject": "ultrawide: VI-Ultrawide by outcome built in, launcher toggle"
+    },
+    {
+      "sha": "d766df8fb629ec8488be340b799fd978cf1e392f",
+      "parents": [
+        "dc1f2030576ce959246457ff4009a35da7d63a81"
+      ],
+      "date": "2026-12-09T18:53:00Z",
+      "author": "skuza-oss",
+      "subject": "overlay: CPU use (VODKA, whole PC) and busiest thread in the F9 panel"
+    },
+    {
+      "sha": "dc1f2030576ce959246457ff4009a35da7d63a81",
+      "parents": [
+        "6f47c6c064b28b8eb7b9144bce342926b0ca5e51"
+      ],
+      "date": "2026-12-09T19:05:00Z",
+      "author": "skuza-oss",
+      "subject": "README: Fluxer and Ko-fi links at the top"
+    },
+    {
+      "sha": "6f47c6c064b28b8eb7b9144bce342926b0ca5e51",
+      "parents": [
+        "a9446ee3d7f8f2ec04f496226ee68779203067a7"
+      ],
+      "date": "2026-12-09T18:41:30Z",
+      "author": "skuza-oss",
+      "subject": "github: issue forms that require specs and logs, needs-logs check"
+    },
+    {
+      "sha": "a9446ee3d7f8f2ec04f496226ee68779203067a7",
+      "parents": [
+        "63c69fadfd6cc12c2ea2572266b173ca9f035842"
+      ],
+      "date": "2026-12-09T18:05:17Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.12: black objects fix, PC Setup, mods folder; NVIDIA only"
+    },
+    {
+      "sha": "63c69fadfd6cc12c2ea2572266b173ca9f035842",
+      "parents": [
+        "d45aa95b9353ca15fefdaa9cfaaceb7950534886"
+      ],
+      "date": "2026-12-09T18:03:02Z",
+      "author": "skuza-oss",
+      "subject": "launcher: PC Setup tab with one-click fixes and LarpCity save import"
+    },
+    {
+      "sha": "d45aa95b9353ca15fefdaa9cfaaceb7950534886",
+      "parents": [
+        "7405f4386d5a6f698aebb9f40242deb1fec17348"
+      ],
+      "date": "2026-12-09T17:44:08Z",
+      "author": "skuza-oss",
+      "subject": "Load native mods, fix NVIDIA black objects, quieter MFG, clearer crashes"
+    },
+    {
+      "sha": "7405f4386d5a6f698aebb9f40242deb1fec17348",
+      "parents": [
+        "72771cbe5c719a715f808c3720654b9e6ff5dfc5"
+      ],
+      "date": "2026-12-09T16:54:47Z",
+      "author": "skuza-oss",
+      "subject": "fix(hooks): size the back-buffer block at 4K too (Series S assert at +0x247af2d)"
+    },
+    {
+      "sha": "72771cbe5c719a715f808c3720654b9e6ff5dfc5",
+      "parents": [
+        "f6b185ab485a47a2380112d1ba436d57db3cdcf7"
+      ],
+      "date": "2026-12-09T16:35:25Z",
+      "author": "skuza-oss",
+      "subject": "launcher: fall back to the git.gtahub.st mirror when GitHub fails; publish-mirror.ps1"
+    },
+    {
+      "sha": "f6b185ab485a47a2380112d1ba436d57db3cdcf7",
+      "parents": [
+        "6c034305a76a55e6551a372545e1dbafbc0cdfc1"
+      ],
+      "date": "2026-12-09T16:10:33Z",
+      "author": "skuza-oss",
+      "subject": "launcher: report VODKA panics as internal errors, not VRAM/pagefile (#12, #15)"
+    },
+    {
+      "sha": "6c034305a76a55e6551a372545e1dbafbc0cdfc1",
+      "parents": [
+        "1bd5988076148fa28a465ee4a358e5dcf67865fe"
+      ],
+      "date": "2026-12-09T15:57:15Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.9: retire the foliage/ground-cover/PBR mesh replacements (#16)"
+    },
+    {
+      "sha": "1bd5988076148fa28a465ee4a358e5dcf67865fe",
+      "parents": [
+        "7949f70131cdd7d4032d5d6c5d7824c5b6b1ea89"
+      ],
+      "date": "2026-12-09T15:36:11Z",
+      "author": "skuza-oss",
+      "subject": "changelog: v0.4.8 includes PR #22 borderless letterboxing"
+    },
+    {
+      "sha": "7949f70131cdd7d4032d5d6c5d7824c5b6b1ea89",
+      "parents": [
+        "0a464742f001f536812ba6058ed586e717dce4bd",
+        "2a14e279e91d40b7ea1c6037de0d529fead680de"
+      ],
+      "date": "2026-12-09T15:21:25Z",
+      "author": "skuza-oss",
+      "subject": "Merge branch 'pr-22' into release/v0.4.8-links"
+    },
+    {
+      "sha": "0a464742f001f536812ba6058ed586e717dce4bd",
+      "parents": [
+        "c63e4b2ae12c09d9d2617ee07113ea5cd8f0d3a7"
+      ],
+      "date": "2026-12-09T15:19:51Z",
+      "author": "skuza-oss",
+      "subject": "launcher: flat brand-coloured Fluxer and Ko-fi cards"
+    },
+    {
+      "sha": "c63e4b2ae12c09d9d2617ee07113ea5cd8f0d3a7",
+      "parents": [
+        "4cfce857a424d3b28f400f40bdc81bf755816762"
+      ],
+      "date": "2026-12-09T15:14:01Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.8: launcher Community (Fluxer) and Support (Ko-fi) links"
+    },
+    {
+      "sha": "2a14e279e91d40b7ea1c6037de0d529fead680de",
+      "parents": [
+        "4cfce857a424d3b28f400f40bdc81bf755816762"
+      ],
+      "date": "2026-12-09T12:11:47Z",
+      "author": "SixEyedVixen",
+      "subject": "fix(window): letterbox/pillarbox borderless fullscreen instead of stretching"
+    },
+    {
+      "sha": "4cfce857a424d3b28f400f40bdc81bf755816762",
+      "parents": [
+        "6afd6b4ce32133a530f03e6863389b401fe58f40"
+      ],
+      "date": "2026-12-09T10:44:32Z",
+      "author": "skuza-oss",
+      "subject": "fix(shader): walk live blocks and bounds-check funcs in heap_index_kinds and fold_uniform_wave_reads"
+    },
+    {
+      "sha": "6afd6b4ce32133a530f03e6863389b401fe58f40",
+      "parents": [
+        "3de473b3e0f5ebc4a89b4b190132223d3163d5d5"
+      ],
+      "date": "2026-12-09T10:07:13Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.7: AMD amdxc64 crash fix (#1723), async Opus/DSP audio (#3858), O(1) XMA cursor (#3828), launcher crash log path fix"
+    },
+    {
+      "sha": "3de473b3e0f5ebc4a89b4b190132223d3163d5d5",
+      "parents": [
+        "81effbd9accad7b7d4e5bbc8fefb9fb3f7d700a6"
+      ],
+      "date": "2026-12-09T01:14:09Z",
+      "author": "skuza-oss",
+      "subject": "v0.4.6: live KBM/PS5/Xbox Scaleform prompts (#3135), native PS5/DS4 HID, crash diagnostics, LarpCity #3033 & #3951"
+    },
+    {
+      "sha": "81effbd9accad7b7d4e5bbc8fefb9fb3f7d700a6",
+      "parents": [
+        "8c515cb7456d2f56ae9531ea7ffd477d2e367f4b"
+      ],
+      "date": "2026-12-09T00:44:09Z",
+      "author": "skuza-oss",
+      "subject": "feat(hdr,launcher): VODKA v0.4.5 — HDR10 output, RT Off moved to Advanced, missing shader-replace guard"
+    },
+    {
+      "sha": "8c515cb7456d2f56ae9531ea7ffd477d2e367f4b",
+      "parents": [
+        "a16059268c23a1ed8d91e713a1b642cadb182ba0"
+      ],
+      "date": "2026-12-08T23:22:39Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.4.4 changelog and launcher version bump"
+    },
+    {
+      "sha": "a16059268c23a1ed8d91e713a1b642cadb182ba0",
+      "parents": [
+        "aea66b519d5df598de98ff0067cedda08ab75a54"
+      ],
+      "date": "2026-12-08T23:20:29Z",
+      "author": "skuza-oss",
+      "subject": "feat(launcher): Downhill Revived-style shell on the ember palette"
+    },
+    {
+      "sha": "aea66b519d5df598de98ff0067cedda08ab75a54",
+      "parents": [
+        "74d76f8366b1b770ff24e80a6cbdb146a5683f13"
+      ],
+      "date": "2026-12-08T22:50:37Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.4.3 changelog, README, and launcher version bump"
+    },
+    {
+      "sha": "74d76f8366b1b770ff24e80a6cbdb146a5683f13",
+      "parents": [
+        "69079dbb3451b018e6a1f2588907e3a0e27127d9"
+      ],
+      "date": "2026-12-08T22:50:37Z",
+      "author": "skuza-oss",
+      "subject": "feat(input,prompts,launcher): add native hybrid Rockstar PC KBM, per-seat controls, PC key-cap prompts, and live F10 Controls"
+    },
+    {
+      "sha": "69079dbb3451b018e6a1f2588907e3a0e27127d9",
+      "parents": [
+        "e18f76348ea67856731fba1e21470dd59ee40904"
+      ],
+      "date": "2026-12-08T22:50:36Z",
+      "author": "skuza-oss",
+      "subject": "feat(gpu): replace NIS with HDR-safe AMD RCAS (default 0.2) and CAS sharpening"
+    },
+    {
+      "sha": "e18f76348ea67856731fba1e21470dd59ee40904",
+      "parents": [
+        "aa9281bca556c98cf01cea0d9e9f724ee13d720a"
+      ],
+      "date": "2026-12-08T21:39:55Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.4.2 changelog and launcher version bump"
+    },
+    {
+      "sha": "aa9281bca556c98cf01cea0d9e9f724ee13d720a",
+      "parents": [
+        "25cf06f4598ed668bf9f0d89e6a65ccf24f1bff5"
+      ],
+      "date": "2026-12-08T21:39:55Z",
+      "author": "skuza-oss",
+      "subject": "feat(window,pipeline): add borderless/windowed modes (borderless default) and fix Alt-Tab pipeline compilation throttling"
+    },
+    {
+      "sha": "25cf06f4598ed668bf9f0d89e6a65ccf24f1bff5",
+      "parents": [
+        "08aa0a434c330c2a7cebe0d4d719add87db934ff"
+      ],
+      "date": "2026-12-08T19:40:45Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.4.1 changelog and launcher version bump"
+    },
+    {
+      "sha": "08aa0a434c330c2a7cebe0d4d719add87db934ff",
+      "parents": [
+        "6ce8461bcea38f230d41c2d30d5f1ade1875289e"
+      ],
+      "date": "2026-12-08T19:10:39Z",
+      "author": "skuza-oss",
+      "subject": "fix(gpu,rr): port static sampler priming (#1858/#3431), keep shadow-map PSOs sync, and fix RR car glass & denoiser patches"
+    },
+    {
+      "sha": "6ce8461bcea38f230d41c2d30d5f1ade1875289e",
+      "parents": [
+        "f9586a27ac55f636554c6fe971ec077d9fbb505b"
+      ],
+      "date": "2026-12-08T18:29:24Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.4.0 changelog, README benchmarks, and launcher v0.4.0"
+    },
+    {
+      "sha": "f9586a27ac55f636554c6fe971ec077d9fbb505b",
+      "parents": [
+        "354bac442030f05dba3d97ad38bd2fc91bfdfe43"
+      ],
+      "date": "2026-12-08T15:21:14Z",
+      "author": "skuza-oss",
+      "subject": "fix(shader): guard non-finite legacy_mul/fast_fp/fract for water foam sim and port #3251 & #3531"
+    },
+    {
+      "sha": "354bac442030f05dba3d97ad38bd2fc91bfdfe43",
+      "parents": [
+        "efcd2aed7d04603e33cf00bc594ff3cdc68b4743"
+      ],
+      "date": "2026-12-08T13:21:41Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,subrender): shard hot maps, cache DispatchMesh List7, and eliminate recording mutexes"
+    },
+    {
+      "sha": "efcd2aed7d04603e33cf00bc594ff3cdc68b4743",
+      "parents": [
+        "779af6e4da32385440075cb584c513327b8c852a"
+      ],
+      "date": "2026-12-08T05:50:00Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,shader,formats,hle): v0.4.0 open-world sprint (#3145 DXIL opt, AVX2 BCPack, mimalloc, deferred detile, #3096/#3121/#1965 shaders, #2458 2-worker XMA)"
+    },
+    {
+      "sha": "779af6e4da32385440075cb584c513327b8c852a",
+      "parents": [
+        "7bb215471c3cb1453456176a79d46bc67389b24f"
+      ],
+      "date": "2026-12-08T00:00:03Z",
+      "author": "skuza-oss",
+      "subject": "feat(dlss): add DLSS Ray Reconstruction (PR #930) and RTX 20/30 INT8 acceleration (dlssg_sm86)"
+    },
+    {
+      "sha": "7bb215471c3cb1453456176a79d46bc67389b24f",
+      "parents": [
+        "840466e2ae213cc1d9dde8d26336957485aa1543"
+      ],
+      "date": "2026-12-07T14:56:46Z",
+      "author": "skuza-oss",
+      "subject": "feat(gpu,hle,qol): v0.3.2 phone/map/shirt streaming fix (#2411), DLSS MIP bias (#2018), Boxon CPU/bandwidth turbo, First-Person View (#86) & DualSense touchpad (#2485)"
+    },
+    {
+      "sha": "840466e2ae213cc1d9dde8d26336957485aa1543",
+      "parents": [
+        "bfe064afb30fe2abcab7228761d431b89b2db086"
+      ],
+      "date": "2026-12-07T13:26:48Z",
+      "author": "skuza-oss",
+      "subject": "fix(gpu,hle): v0.3.1 black close-up terrain & streamed texture fixes (#939, MiniXS #469/#471, #764 LARP_FILLED_LEVELS, #2231)"
+    },
+    {
+      "sha": "bfe064afb30fe2abcab7228761d431b89b2db086",
+      "parents": [
+        "64253c86a4a03652a73f10ede826d9e7931b4165"
+      ],
+      "date": "2026-12-07T05:29:34Z",
+      "author": "skuza-oss",
+      "subject": "chore(release): prepare VODKA v0.3.0 docs, benchmarks, credits and launcher version bump"
+    },
+    {
+      "sha": "64253c86a4a03652a73f10ede826d9e7931b4165",
+      "parents": [
+        "b7669275c4dc27c9e1a93ff6dfdb7a3cd4fe6192"
+      ],
+      "date": "2026-12-07T04:57:12Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu): Round 3.5 Gimzzy sendprep, placeline & cullfirst (+4-7 FPS 1% low, 0 shader cache invalidation)"
+    },
+    {
+      "sha": "b7669275c4dc27c9e1a93ff6dfdb7a3cd4fe6192",
+      "parents": [
+        "ed07de85bbc97b4a397f3d76148c142a53fcef92"
+      ],
+      "date": "2026-12-07T04:33:21Z",
+      "author": "skuza-oss",
+      "subject": "feat(audio,gpu,shader): Round 3 Gimzzy v3 audio crackling cure, RAM/VRAM leak fixes, sweepfree/cardwait/RT_FAST_TRACE & larp-shader speedups + meshexact"
+    },
+    {
+      "sha": "ed07de85bbc97b4a397f3d76148c142a53fcef92",
+      "parents": [
+        "c446437ee0e98708feecbcd51abdc3b4e014a467"
+      ],
+      "date": "2026-12-07T03:33:26Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,hle,formats): Round 2 CPU critical path, 8GB VRAM heaps, ownedslab, parallel PSO blobs & #1418"
+    },
+    {
+      "sha": "c446437ee0e98708feecbcd51abdc3b4e014a467",
+      "parents": [
+        "bc78273fef01c7a1855b5d1ed7d2fe09159849d7"
+      ],
+      "date": "2026-12-07T03:16:44Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,shaders,hle): Round 1A compute RT shader opts, LiveSlab DXR, #1477 clamp, #1640/#1700/#1403 + 9 upstream fixes"
+    },
+    {
+      "sha": "bc78273fef01c7a1855b5d1ed7d2fe09159849d7",
+      "parents": [
+        "05674854d714d66c358c551119932cb55b607793"
+      ],
+      "date": "2026-12-07T02:56:10Z",
+      "author": "skuza-oss",
+      "subject": "perf(gpu,formats): Wave 1 scoped barriers and upstream CPU hot-path ports (#1437, #1447, #1459, #1526, #1713, #1716)"
+    },
+    {
+      "sha": "05674854d714d66c358c551119932cb55b607793",
+      "parents": [
+        "66400015f7c2c55f1e11f2d33c8ab16f0ae6e55e"
+      ],
+      "date": "2026-12-07T02:55:43Z",
+      "author": "skuza-oss",
+      "subject": "feat(overlay,launcher): theme all in-game overlays, move theme to settings, add Keybinds tab"
+    },
+    {
+      "sha": "66400015f7c2c55f1e11f2d33c8ab16f0ae6e55e",
+      "parents": [
+        "6ac24446f749a1c596661bd3e0b78784fc2f38e3"
+      ],
+      "date": "2026-12-06T23:28:48Z",
+      "author": "skuza-oss",
+      "subject": "Port NVIDIA shadow/water/reflection fixes and GPU/CPU perf pack from community larp (v0.2.2)"
+    },
+    {
+      "sha": "6ac24446f749a1c596661bd3e0b78784fc2f38e3",
+      "parents": [
+        "dd127cea82da0aaca9ba7505ae4cebda67cfdc24"
+      ],
+      "date": "2026-12-06T22:51:07Z",
+      "author": "skuza-oss",
+      "subject": "Port async geometry/shadow PSO compilation, stall logs, auto nvprofile, and Series S TAAU fallback (v0.2.1)"
+    },
+    {
+      "sha": "dd127cea82da0aaca9ba7505ae4cebda67cfdc24",
+      "parents": [
+        "c8f4ca2f166e6340679eaa88cad173fabd88b71f"
+      ],
+      "date": "2026-12-06T22:05:36Z",
+      "author": "skuza-oss",
+      "subject": "Add GitHub Releases auto-updater and rename larp.exe to vodka.exe (v0.2.0)"
+    },
+    {
+      "sha": "c8f4ca2f166e6340679eaa88cad173fabd88b71f",
+      "parents": [
+        "55c5f0b5bc8900c9be763a5b270dd9f65fb13550"
+      ],
+      "date": "2026-12-06T21:54:57Z",
+      "author": "skuza-oss",
+      "subject": "Add Heat Haze toggle (heat_haze / LARP_HEAT_HAZE) and bump to v0.1.1"
+    },
+    {
+      "sha": "55c5f0b5bc8900c9be763a5b270dd9f65fb13550",
+      "parents": [
+        "16cf2f168ccf29f27bf5eedd4f0c7fa19a2efa5b"
+      ],
+      "date": "2026-12-06T21:31:29Z",
+      "author": "skuza-oss",
+      "subject": "fix(gpu,launcher): disable constexpr std::mutex ABI break and set VODKA V app icon"
+    },
+    {
+      "sha": "16cf2f168ccf29f27bf5eedd4f0c7fa19a2efa5b",
+      "parents": [
+        "6d7e6294f7b2fb83426ffc4a73d4ad135b1b885e"
+      ],
+      "date": "2026-12-06T21:12:33Z",
+      "author": "skuza-oss",
+      "subject": "feat(postfx,launcher): add post-processing screen effect toggles"
+    },
+    {
+      "sha": "6d7e6294f7b2fb83426ffc4a73d4ad135b1b885e",
+      "parents": [
+        "33685ab2ee4c3d91b3be37776fb659ba17793607"
+      ],
+      "date": "2026-12-06T20:37:39Z",
+      "author": "Antigravity",
+      "subject": "feat: port VRAM/RT/pool perf fixes and rebrand to VODKA by skuza"
+    },
+    {
+      "sha": "33685ab2ee4c3d91b3be37776fb659ba17793607",
+      "parents": [
+        "5eb70a9f5d3bcf78a7b31b8d8554060fa7ad48d8"
+      ],
+      "date": "2026-12-06T19:51:26Z",
+      "author": "Antigravity",
+      "subject": "launcher: add custom frameless titlebar and Ember dark-orange default theme"
+    },
+    {
+      "sha": "5eb70a9f5d3bcf78a7b31b8d8554060fa7ad48d8",
+      "parents": [
+        "f779d935e5cf4bab0b5ee3f0949c13b08d0be03a"
+      ],
+      "date": "2026-12-06T19:39:44Z",
+      "author": "Antigravity",
+      "subject": "launcher: integrate MFG-Unlocker v1.7.3 and player-first settings UI"
+    },
+    {
+      "sha": "f779d935e5cf4bab0b5ee3f0949c13b08d0be03a",
+      "parents": [
+        "931cd1d2492c4a4a8d04beebb4e422ad01d6a359"
+      ],
+      "date": "2026-12-06T18:59:16Z",
+      "author": "Antigravity",
+      "subject": "feat(release): add monochrome Tauri v2 launcher, runtime downloader, packager, and benchmark docs"
+    },
+    {
+      "sha": "931cd1d2492c4a4a8d04beebb4e422ad01d6a359",
+      "parents": [
+        "56d50fe5df81eec7d22d94d937780b955d13ad6c"
+      ],
+      "date": "2026-12-06T18:59:16Z",
+      "author": "Antigravity",
+      "subject": "fix(gpu,hle,formats): port community reliability, BC7, save recovery, upload dedup, and capture fixes"
+    },
+    {
+      "sha": "56d50fe5df81eec7d22d94d937780b955d13ad6c",
+      "parents": [
+        "c3fd1d467b918d27d7e02ffc27a85b6e4956e7fd"
+      ],
+      "date": "2026-12-06T18:59:15Z",
+      "author": "Antigravity",
+      "subject": "feat(cli): add prepare-shaders subcommand for offline shader cache prewarming"
+    },
+    {
+      "sha": "c3fd1d467b918d27d7e02ffc27a85b6e4956e7fd",
+      "parents": [
+        "2bfa9230f9aa6ab8e6a0efbd169b5d6c1aa80272"
+      ],
+      "date": "2026-12-06T18:59:15Z",
+      "author": "Antigravity",
+      "subject": "fix(shaders): preserve unfused SV_Position invariance and restore precise on stock RT shaders"
+    },
+    {
+      "sha": "2bfa9230f9aa6ab8e6a0efbd169b5d6c1aa80272",
+      "parents": [
+        "5ffa8f60d30ed0bc127fa402f5b84d8b95a2789d"
+      ],
+      "date": "2026-12-06T14:02:43Z",
+      "author": "Antigravity",
+      "subject": "fix(shader): remap only live block calls in drop_unused_functions to prevent OOB on repeat pass"
+    },
+    {
+      "sha": "5ffa8f60d30ed0bc127fa402f5b84d8b95a2789d",
+      "parents": [
+        "c89b114f120eb2844b897cf7211471348a11fdab"
+      ],
+      "date": "2026-12-06T13:42:01Z",
+      "author": "Antigravity",
+      "subject": "sprint8(hlsl): native SM 6.6 replacements for 940c2635, f0c91b4d (MaterialMasks), f841ad74/5bd95fde (ped meshes), 0908c3a8 (clouds), 2d0cace6 (hair)"
+    },
+    {
+      "sha": "c89b114f120eb2844b897cf7211471348a11fdab",
+      "parents": [
+        "4880fc488b6bf0137b1e5de4b445a4209e7b6c52"
+      ],
+      "date": "2026-12-06T13:42:01Z",
+      "author": "Antigravity",
+      "subject": "sprint8(shader): guarded select elim, post-retype dominator reuse, and packed signature ordering fix (-13,959 DXIL insts / -5.36%)"
+    },
+    {
+      "sha": "4880fc488b6bf0137b1e5de4b445a4209e7b6c52",
+      "parents": [
+        "7cc09805edb6b04fb2ab8c36f3a33ff419248874"
+      ],
+      "date": "2026-12-06T13:42:01Z",
+      "author": "Antigravity",
+      "subject": "sprint8(gpu): trailing copy-back/compare coalescing, depth-twin subresource containment + CopyResource, and 128 MiB spare DEFAULT heap VRAM trim"
+    },
+    {
+      "sha": "7cc09805edb6b04fb2ab8c36f3a33ff419248874",
+      "parents": [
+        "2a524c5cf7ca1f60461da4af967d123b90fb30ea"
+      ],
+      "date": "2026-12-06T10:27:13Z",
+      "author": "Antigravity",
+      "subject": "sprint7(hlsl): native SM 6.6 replacements for a6a6702e (ground-cover mesh), b7a81f5b (PBR mesh), 34fb51b8 & 2dc364df (GI compute)"
+    },
+    {
+      "sha": "2a524c5cf7ca1f60461da4af967d123b90fb30ea",
+      "parents": [
+        "3898acfd979d39532844e572ae83f53b7f97c70b"
+      ],
+      "date": "2026-12-06T10:27:13Z",
+      "author": "Antigravity",
+      "subject": "sprint7(shader): float select/phi bitcast elimination, native bitfield extracts, linear block merge, and raw widening (-10,615 insts)"
+    },
+    {
+      "sha": "3898acfd979d39532844e572ae83f53b7f97c70b",
+      "parents": [
+        "ff9ebc020dd16aac0f703cbc81f8cc5278d4cae8"
+      ],
+      "date": "2026-12-06T10:27:13Z",
+      "author": "Antigravity",
+      "subject": "sprint7(gpu): copy-back tail coalescing, read-only depth-twin sync, RT/prep alloc reductions, and DLSS cardzones marker"
+    },
+    {
+      "sha": "ff9ebc020dd16aac0f703cbc81f8cc5278d4cae8",
+      "parents": [
+        "250f2def6c6abc379fc721e3447f94d6aa2e9d6a"
+      ],
+      "date": "2026-12-06T09:11:09Z",
+      "author": "Antigravity",
+      "subject": "sprint6(hlsl): DoF early-discard, native post-process 7c649c42, foliage mesh shaders adc5c689/89a62261, and Wave32 Poisson a25ed0e3"
+    },
+    {
+      "sha": "250f2def6c6abc379fc721e3447f94d6aa2e9d6a",
+      "parents": [
+        "94e8ede5ee4d1ed2b2f37b2587f48faed96794fc"
+      ],
+      "date": "2026-12-06T09:11:09Z",
+      "author": "Antigravity",
+      "subject": "sprint6(shader): native IsNaN/IsInf/IsFinite class lowering, f16 round-trip & quad-deriv folds, uniform ballot elim"
+    },
+    {
+      "sha": "94e8ede5ee4d1ed2b2f37b2587f48faed96794fc",
+      "parents": [
+        "491d1312c3971c413894e6199529f8dc152cfdf6"
+      ],
+      "date": "2026-12-06T09:11:09Z",
+      "author": "Antigravity",
+      "subject": "sprint6(gpu): maintenance list coalescing, RT TLAS/barrier reuse, depth-twin skip, and zero-copy NIS sharpen"
+    },
+    {
+      "sha": "491d1312c3971c413894e6199529f8dc152cfdf6",
+      "parents": [
+        "175d8687e7286eec487462e010bdad9b016c3a48"
+      ],
+      "date": "2026-12-06T07:56:41Z",
+      "author": "Antigravity",
+      "subject": "sprint5(hlsl): native HLSL 6.6 replacements for eae3498e (Wave32 classify), 43fc2af1 (terrain), and 43e24028 (deferred PBR)"
+    },
+    {
+      "sha": "175d8687e7286eec487462e010bdad9b016c3a48",
+      "parents": [
+        "a7bcea2ab4b3fd536c76c42a1c17978c22d51651"
+      ],
+      "date": "2026-12-06T07:56:39Z",
+      "author": "Antigravity",
+      "subject": "sprint5(shader): overflow-guard elim, 64/96/128-bit rawBufferLoad widening, native IMad/UMulHi & FAST_FP peepholes"
+    },
+    {
+      "sha": "a7bcea2ab4b3fd536c76c42a1c17978c22d51651",
+      "parents": [
+        "d582f18f122fd8fc8f2beb627a1b2281bf0be960"
+      ],
+      "date": "2026-12-06T07:56:39Z",
+      "author": "Antigravity",
+      "subject": "sprint5(gpu): command-list coalescing, heapfeed overlap merge, and RT BVH barrier batching"
+    },
+    {
+      "sha": "d582f18f122fd8fc8f2beb627a1b2281bf0be960",
+      "parents": [
+        "7a943dd403e984ddbba654769a484530800d1a61"
+      ],
+      "date": "2026-12-06T03:51:21Z",
+      "author": "Antigravity",
+      "subject": "sprint4(hlsl): strip precise qualifiers, disable diagnostic rt_count atomics, and specialize RayQuery triangles-only"
+    },
+    {
+      "sha": "7a943dd403e984ddbba654769a484530800d1a61",
+      "parents": [
+        "99b03b89fd247c1ef99b0d294dc1120c2b14b58b"
+      ],
+      "date": "2026-12-06T03:51:21Z",
+      "author": "Antigravity",
+      "subject": "sprint4(gpu): zero-GS TOPO(19) bypass (241 pipelines), skip empty lists, lazy state replay & depth-twin/barrier opts"
+    },
+    {
+      "sha": "99b03b89fd247c1ef99b0d294dc1120c2b14b58b",
+      "parents": [
+        "ebe88c9c246b90960ca0d6b65c862341d4ab967d"
+      ],
+      "date": "2026-12-06T03:51:21Z",
+      "author": "Antigravity",
+      "subject": "sprint4(shader): FAST_FP LLVM fast-math flags, hw legacyF32ToF16/IBfe/UBfe/FMax/FMad, and peephole opts"
+    },
+    {
+      "sha": "ebe88c9c246b90960ca0d6b65c862341d4ab967d",
+      "parents": [
+        "513dffb84937d96b4ada2370613104a1d429b289"
+      ],
+      "date": "2026-12-06T02:48:16Z",
+      "author": "Antigravity",
+      "subject": "sprint3(hlsl): native HLSL 6.6 replacements for DoF 456f02b5 and foliage G-buffer 6539386a/64ea0f34"
+    },
+    {
+      "sha": "513dffb84937d96b4ada2370613104a1d429b289",
+      "parents": [
+        "15818edbdf484564a060d3a5b04a02fec4bb4f72"
+      ],
+      "date": "2026-12-06T02:48:16Z",
+      "author": "Antigravity",
+      "subject": "sprint3(shader-opt): S3 t252/t253/handle LICM & CSE, S5 rawBufferLoad vectorization, S4 4-vertex rect_list_gs strip"
+    },
+    {
+      "sha": "15818edbdf484564a060d3a5b04a02fec4bb4f72",
+      "parents": [
+        "511cfb4b686b15c4955f009070c82bae7dd7ce4a"
+      ],
+      "date": "2026-12-06T02:48:16Z",
+      "author": "Antigravity",
+      "subject": "sprint3(shader-lower): S2 fast v_mul_legacy_f32 (bit 256), S1 4-dword sampler waterfall collapse, S5 uniform v_readfirstlane"
+    },
+    {
+      "sha": "511cfb4b686b15c4955f009070c82bae7dd7ce4a",
+      "parents": [
+        "95ecba292d01226d28a7ef14bf370eefa37d803b"
+      ],
+      "date": "2026-12-06T02:11:58Z",
+      "author": "Antigravity",
+      "subject": "bench: opt-in LARP_LAZY_PIPELINES=1 for fast on-demand shader/PSO benchmarking"
+    },
+    {
+      "sha": "95ecba292d01226d28a7ef14bf370eefa37d803b",
+      "parents": [
+        "def3cc7f88fecf33091015fd090397cfa0fe10c9"
+      ],
+      "date": "2026-12-06T02:04:01Z",
+      "author": "Antigravity",
+      "subject": "bench: extend LARP_BENCH_AUTO_ENTER while menu is active after cold PSO warmup"
+    },
+    {
+      "sha": "def3cc7f88fecf33091015fd090397cfa0fe10c9",
+      "parents": [
+        "468eb249d0fdf4ea315e2dc006f238eacaf84987"
+      ],
+      "date": "2026-12-06T02:01:37Z",
+      "author": "Antigravity",
+      "subject": "sprint2(shader): INT_RANGE DXIL pass + optimized RaytraceVBuffer (6 shaders) & fullscreen 7c649c42"
+    },
+    {
+      "sha": "468eb249d0fdf4ea315e2dc006f238eacaf84987",
+      "parents": [
+        "2df037d22e64828f338572486834938df6425080"
+      ],
+      "date": "2026-12-06T02:01:37Z",
+      "author": "Antigravity",
+      "subject": "sprint2(d3d12): ROOT_CACHE, DENY_* & DATA_STATIC root flags, lock-free descriptor bitmap/sweep, 32 MiB texheap blocks"
+    },
+    {
+      "sha": "2df037d22e64828f338572486834938df6425080",
+      "parents": [
+        "17d0a9ad129867181c045cb4d087956a81324b9a"
+      ],
+      "date": "2026-12-06T02:01:37Z",
+      "author": "Antigravity",
+      "subject": "sprint2(submit): coalesce copy-queue drains, early fed-heap DMA, O(1) held queue, single-lock texevents"
+    },
+    {
+      "sha": "17d0a9ad129867181c045cb4d087956a81324b9a",
+      "parents": [
+        "fd38bcce2731dd3aacbd8e81c34f408caa9b4fa2"
+      ],
+      "date": "2026-12-06T01:19:38Z",
+      "author": "Antigravity",
+      "subject": "bench: opt-in LARP_BENCH_AUTO_ENTER for unattended profiling"
+    },
+    {
+      "sha": "fd38bcce2731dd3aacbd8e81c34f408caa9b4fa2",
+      "parents": [
+        "accc12aeffb67e48469aba9232c8cc4d3bf36a93"
+      ],
+      "date": "2026-12-06T01:00:49Z",
+      "author": "Antigravity",
+      "subject": "sprint1(cpu): eliminate per-draw/barrier/final-range allocations, lock contention, and redundant topology/COM traffic"
+    },
+    {
+      "sha": "accc12aeffb67e48469aba9232c8cc4d3bf36a93",
+      "parents": [
+        "ce75e9b696e159f76ac6d45427e4dc7a2c90056f"
+      ],
+      "date": "2026-12-06T01:00:49Z",
+      "author": "Antigravity",
+      "subject": "sprint1(gpu): 1080p swap-chain, LARP_RT toggle, DLSS Preset K + mip-bias + reactive mask, MFGUnlocker + 6-slot FG ring"
+    },
+    {
+      "sha": "ce75e9b696e159f76ac6d45427e4dc7a2c90056f",
+      "parents": [],
+      "date": "2026-12-06T00:39:46Z",
+      "author": "Antigravity",
+      "subject": "base: upstream cnf src_3 (67a25de)"
+    }
+  ]
+}
