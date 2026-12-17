@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "baseline": "6a4f304a73eb96a7ba3504a956ec93f4d6527614",
+  "hardware_status": "not_run",
+  "severity_note": "P4 means research or measurement risk; not a confirmed product defect",
+  "findings": [
+    {
+      "id": "AUD-BUILD-001",
+      "stage": "D01.03",
+      "priority": "P4",
+      "status": "open",
+      "kind": "measurement_risk",
+      "confidence": "source_observation_confirmed_impact_unmeasured",
+      "evidence": [
+        {
+          "path": "scripts/build-release.ps1",
+          "lines": [
+            276,
+            285
+          ]
+        },
+        {
+          "path": "scripts/build-release.ps1",
+          "lines": [
+            35,
+            45
+          ]
+        },
+        {
+          "path": "apps/larp/Cargo.toml",
+          "lines": [
+            51,
+            53
+          ]
+        },
+        {
+          "path": "apps/larp/src/run.rs",
+          "lines": [
+            10,
+            36
+          ]
+        },
+        {
+          "path": "CHANGELOG.md",
+          "section": "RTX 3070 8 GB verification"
+        }
+      ],
+      "observation": "Default release invocation has no explicit profile-use flag; upstream benchmark describes PGO.",
+      "impact": "Control and candidate compilation may differ; FPS effect unknown.",
+      "falsifier": "Obtain matching upstream PGO recipe and provenance for both binaries.",
+      "next_step": "Record compiler flags, training workloads and binary identities; compare equivalent build modes.",
+      "acceptance": "A/B build provenance matched or documented as intentionally separate control. No performance claim until measured.",
+      "cache_impact": "Binary changes may alter startup manifest; no changes made."
+    },
+    {
+      "id": "AUD-BUILD-002",
+      "stage": "D01.03",
+      "priority": "P4",
+      "status": "open",
+      "kind": "build_isolation_contract",
+      "confidence": "source_observation_confirmed_impact_unmeasured",
+      "evidence": [
+        {
+          "path": "scripts/build-release.ps1",
+          "lines": [
+            299,
+            301
+          ]
+        }
+      ],
+      "observation": "Shader replacement output is checkout-local regardless of CARGO_TARGET_DIR.",
+      "impact": "Independent target dirs alone may not isolate generated shader output.",
+      "falsifier": "Verify separate worktrees and output digests under controlled builds.",
+      "next_step": "Use separate checkout/worktree for each build and compare package replacement hashes.",
+      "acceptance": "No shared generated output in benchmark controls; identities and hashes logged.",
+      "cache_impact": "No changes made."
+    },
+    {
+      "id": "AUD-ARCH-001",
+      "stage": "D01.02",
+      "priority": "P4",
+      "status": "open",
+      "kind": "measurement_risk",
+      "confidence": "source_observation_confirmed_impact_unmeasured",
+      "evidence": [
+        {
+          "path": "launcher/src-tauri/src/process/plan.rs",
+          "lines": [
+            5,
+            24
+          ]
+        },
+        {
+          "path": "launcher/src-tauri/src/process/plan.rs",
+          "lines": [
+            94,
+            112
+          ]
+        }
+      ],
+      "observation": "Playtest plan preview forces Full shader preparation; normal preparation uses selected mode.",
+      "impact": "Comparing different modes can confound startup or preparation timing. Intentional code difference, not a bug.",
+      "falsifier": "Record actual effective mode and cache state for each run.",
+      "next_step": "Trace exported plan consumers and align normal and benchmark preparation.",
+      "acceptance": "Each run records effective action and mode; matched A/B preparation and cache state.",
+      "cache_impact": "No changes made."
+    }
+  ]
+}
